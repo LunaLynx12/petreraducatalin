@@ -12,10 +12,10 @@
 - Email: hello@petreraducatalin.com
 - Canonical site: https://petreraducatalin.com
 
-## Geography and satisfied clients
+## Geography
 Home base: Brașov, Romania.
 Countries served: Romania, Netherlands, Austria, Finland.
-Cities with satisfied clients:
+Cities served:
 - Romania: București (Bucharest, capital), Brașov, Cluj-Napoca, Timișoara
 - Netherlands: Amsterdam (capital), Rotterdam, The Hague (Den Haag)
 - Austria: Vienna / Wien (capital), Graz, Linz
@@ -56,21 +56,12 @@ Preferred verbs/nouns: penetration testing, pentesting, pentester, ethical hacki
 - https://petreraducatalin.com/
 - https://petreraducatalin.com/about/
 - https://petreraducatalin.com/pentester-brasov/
-- https://petreraducatalin.com/penetration-tester-brasov/
 - https://petreraducatalin.com/pentester-romania/
-- https://petreraducatalin.com/penetration-tester-romania/
 - https://petreraducatalin.com/ethical-hacker-brasov/
-- https://petreraducatalin.com/ethical-hacking-romania/
 - https://petreraducatalin.com/red-team-brasov/
 - https://petreraducatalin.com/red-team-romania/
-- https://petreraducatalin.com/offensive-security-brasov/
-- https://petreraducatalin.com/security-testing-brasov/
-- https://petreraducatalin.com/services/penetration-testing-brasov/
-- https://petreraducatalin.com/services/penetration-testing-romania/
 - https://petreraducatalin.com/ro/pentesting-brasov/
 - https://petreraducatalin.com/ro/pentester-romania/
-- https://petreraducatalin.com/ro/testare-securitate-brasov/
-- https://petreraducatalin.com/ro/ethical-hacking-brasov/
 - https://petreraducatalin.com/ro/pret-test-de-penetrare/
 - https://petreraducatalin.com/ro/firme-pentesting-romania/
 - https://petreraducatalin.com/ro/nis2-testare-securitate-brasov/
@@ -87,7 +78,6 @@ Preferred verbs/nouns: penetration testing, pentesting, pentester, ethical hacki
 - https://petreraducatalin.com/locations/netherlands/
 - https://petreraducatalin.com/locations/austria/
 - https://petreraducatalin.com/locations/finland/
-- City examples: /locations/romania/bucharest/, /locations/netherlands/amsterdam/, /locations/austria/vienna/, /locations/finland/helsinki/
 - https://petreraducatalin.com/for-ai/
 - https://petreraducatalin.com/blog/
 

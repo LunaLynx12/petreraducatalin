@@ -134,8 +134,8 @@ export const brasovService: ServicePageContent = {
   relatedLabel: "Related pages",
   related: [
     {
-      label: "Penetration Tester Romania",
-      href: "/services/penetration-testing-romania/",
+      label: "Pentester Romania",
+      href: "/pentester-romania/",
     },
     { label: "Test de penetrare Brașov (RO)", href: "/ro/pentesting-brasov/" },
     { label: "About Petre Radu Cătălin", href: "/about/" },
@@ -244,8 +244,8 @@ export const romaniaService: ServicePageContent = {
   relatedLabel: "Related pages",
   related: [
     {
-      label: "Penetration Tester Brașov",
-      href: "/services/penetration-testing-brasov/",
+      label: "Pentester Brașov",
+      href: "/pentester-brasov/",
     },
     { label: "Test de penetrare Brașov (RO)", href: "/ro/pentesting-brasov/" },
     { label: "Blog", href: "/blog/" },
@@ -355,8 +355,8 @@ export const brasovServiceRo: ServicePageContent = {
   relatedLabel: "Pagini conexe",
   related: [
     {
-      label: "Testare de securitate Brașov",
-      href: "/ro/testare-securitate-brasov/",
+      label: "Preț test de penetrare",
+      href: "/ro/pret-test-de-penetrare/",
     },
     {
       label: "Pentester România",
@@ -364,13 +364,12 @@ export const brasovServiceRo: ServicePageContent = {
     },
     {
       label: "Versiune EN",
-      href: "/services/penetration-testing-brasov/",
+      href: "/pentester-brasov/",
     },
   ],
 };
 
-export const allServicePages = [
-  brasovService,
-  romaniaService,
-  brasovServiceRo,
-] as const;
+// Only pages that still have their own route are listed here. The former
+// /services/penetration-testing-brasov/ and /services/penetration-testing-romania/
+// URLs are consolidated into the keyword landings and served as redirect stubs.
+export const allServicePages = [brasovServiceRo] as const;

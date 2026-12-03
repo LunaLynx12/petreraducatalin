@@ -56,7 +56,7 @@ Cloud-ul securizează platforma. Tu securizezi **identitatea, datele și expuner
 - SSRF către metadata endpoints unde aplicația permite
 - abuz de CI/CD tokens găsite în pipeline logs
 
-Un checklist CIS fără exploatare nu înlocuiește asta. Pentru engagement, vezi [services / Romania](/services/penetration-testing-romania/) sau contactează-mă direct.
+Un checklist CIS fără exploatare nu înlocuiește asta. Pentru engagement, vezi [services / Romania](/pentester-romania/) sau contactează-mă direct.
 
 ## Mini-checklist înainte să mă suni
 

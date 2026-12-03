@@ -9,7 +9,7 @@
     "start": "next start",
     "lint": "eslint .",
     "prebuild": "node scripts/generate-rss.mjs",
-    "postbuild": "node scripts/postbuild-html.mjs && node scripts/verify-export.mjs",
+    "postbuild": "node scripts/postbuild-html.mjs && node scripts/postbuild-redirects.mjs && node scripts/verify-export.mjs",
     "verify:export": "node scripts/verify-export.mjs",
     "generate:rss": "node scripts/generate-rss.mjs",
     "generate:fonts": "node scripts/generate-fonts.mjs",

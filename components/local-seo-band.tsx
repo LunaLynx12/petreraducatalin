@@ -15,13 +15,13 @@ const links = [
     text: "Adversary-style offensive assessments aligned to MITRE ATT&CK.",
   },
   {
-    href: "/offensive-security-brasov/",
-    title: "Offensive Security Brașov",
-    text: "Ethical hacking, security testing, and penetration testing from Brașov.",
+    href: "/ethical-hacker-brasov/",
+    title: "Ethical Hacker Brașov",
+    text: "Authorized offensive testing with scope, evidence, and fix guidance.",
   },
   {
-    href: "/ro/testare-securitate-brasov/",
-    title: "Testare de securitate Brașov",
+    href: "/ro/pentesting-brasov/",
+    title: "Test de penetrare Brașov",
     text: "Pagină în română pentru testare ofensivă și test de penetrare local.",
   },
 ];

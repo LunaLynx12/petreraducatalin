@@ -142,32 +142,24 @@ export const SERVICE_LINKS = [
     href: "/pentester-brasov/",
   },
   {
-    label: "Penetration Tester Brașov",
-    href: "/penetration-tester-brasov/",
+    label: "Ethical Hacker Brașov",
+    href: "/ethical-hacker-brasov/",
   },
   {
     label: "Red Team Brașov",
     href: "/red-team-brasov/",
   },
   {
-    label: "Offensive Security Brașov",
-    href: "/offensive-security-brasov/",
-  },
-  {
-    label: "Ethical Hacking Romania",
-    href: "/ethical-hacking-romania/",
-  },
-  {
     label: "Pentester Romania",
     href: "/pentester-romania/",
   },
   {
-    label: "Test de penetrare Brașov",
-    href: "/ro/pentesting-brasov/",
+    label: "Red Team Romania",
+    href: "/red-team-romania/",
   },
   {
-    label: "Testare de securitate Brașov",
-    href: "/ro/testare-securitate-brasov/",
+    label: "Test de penetrare Brașov",
+    href: "/ro/pentesting-brasov/",
   },
   {
     label: "Preț test de penetrare",

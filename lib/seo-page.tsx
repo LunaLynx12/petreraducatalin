@@ -1,23 +1,17 @@
 import type { Metadata } from "next";
 import { siteConfig } from "@/data/site";
 import type { KeywordLanding } from "@/data/seo-pages";
-import { languagesForPath } from "@/data/hreflang";
+import { buildLanguageAlternates } from "@/data/hreflang";
 import { ogImages } from "@/lib/metadata";
 import { ServiceLanding } from "@/components/service-landing";
 
 export function keywordMetadata(page: KeywordLanding): Metadata {
-  const languages = languagesForPath(page.path);
-
   return {
     title: { absolute: page.metaTitle },
     description: page.metaDescription,
     alternates: {
       canonical: `${siteConfig.url}${page.path}`,
-      languages: {
-        en: languages.en,
-        ro: languages.ro,
-        "x-default": languages.en,
-      },
+      languages: buildLanguageAlternates(page.path),
     },
     openGraph: {
       type: "website",
