@@ -5,11 +5,14 @@ import {
   Linkedin,
   Mail,
   MapPin,
+  Phone,
 } from "lucide-react";
 import { SectionHeader } from "@/components/section-header";
 import { Reveal } from "@/components/reveal";
 import { ContactForm } from "@/components/contact-form";
 import { siteConfig } from "@/data/site";
+
+const whatsappNumber = "+40773280792";
 
 const contactChannels = [
   {
@@ -17,6 +20,12 @@ const contactChannels = [
     label: "Email",
     value: siteConfig.email,
     href: `mailto:${siteConfig.email}`,
+  },
+  {
+    icon: Phone,
+    label: "WhatsApp",
+    value: "0773 280 792",
+    href: `https://wa.me/40773280792`,
   },
   {
     icon: Linkedin,
