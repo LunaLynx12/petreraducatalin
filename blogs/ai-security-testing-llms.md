@@ -1,6 +1,6 @@
 ---
 title: "AI Security: Testing LLMs for Prompt Injection and Data Exfiltration"
-date: "2026-07-02"
+date: "2026-09-08"
 excerpt: "A field guide to how I evaluate AI systems offensively - prompt injection, indirect injection through retrieved content, and the data-exfiltration bugs that leak what LLMs are told through their own outputs."
 tags: ["AI Security","Penetration Testing","LLM Security"]
 readTime: "10 min read"

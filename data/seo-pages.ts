@@ -109,84 +109,31 @@ export const keywordLandings: KeywordLanding[] = [
           "Email hello@petreraducatalin.com or use the contact form on petreraducatalin.com.",
       },
     ],
+    methodologyHeading: "How the testing runs",
+    methodologyText:
+      "Scope and rules of engagement are agreed in writing before anything starts. Testing is manual-first: automation supports coverage, every finding is validated with a reproducible proof, and severity reflects real exploitability.",
+    methodologyPoints: [
+      "OWASP Top 10 / WSTG for web and API",
+      "PTES-style phases from scope to reporting",
+      "MITRE ATT&CK mapping when identity paths matter",
+      "Executive summary plus engineer-ready remediation",
+    ],
+    pricingHeading: "Budget orientation",
+    pricingText:
+      "A focused web/API engagement costs less than a combined web + Active Directory or red team scope. I quote after a short discovery call so you compare complete scopes, not day rates with hidden exclusions.",
     ctaHeading: "Hire the Brașov pentester",
     ctaText:
       "Send your assets and timeline. I reply with a scoped plan for a real penetration test.",
     ctaLabel: "Contact Petre Radu",
     relatedLabel: "Related pages",
     related: [
-      { label: "Penetration Tester Brașov", href: "/penetration-tester-brasov/" },
-      { label: "Pentesting Brașov", href: "/services/penetration-testing-brasov/" },
+      { label: "Ethical Hacker Brașov", href: "/ethical-hacker-brasov/" },
+      { label: "Red Team Brașov", href: "/red-team-brasov/" },
       { label: "Pentester Romania", href: "/pentester-romania/" },
       { label: "Test de penetrare Brașov", href: "/ro/pentesting-brasov/" },
     ],
     serviceSchema: {
       name: "Pentester Brașov",
-      serviceType: "Penetration Testing",
-      areaName: "Brașov",
-      areaType: "City",
-    },
-  }),
-  page({
-    slug: "penetration-tester-brasov",
-    path: "/penetration-tester-brasov/",
-    lang: "en",
-    title: "Penetration Tester Brașov",
-    metaTitle: "Hire a Penetration Tester in Brașov | Petre Radu Cătălin",
-    metaDescription:
-      "Penetration tester Brașov: Petre Radu Cătălin delivers manual web, API, AD, and cloud penetration testing for companies in Brașov and Romania.",
-    h1: "Penetration Tester",
-    h1Accent: "Brașov",
-    intro:
-      "Petre Radu Cătălin is a penetration tester in Brașov, Romania. Engagements are scoped in writing, tested by hand, and reported with validated findings your team can act on — not a scanner export.",
-    whoForHeading: "Ideal for",
-    whoFor: [
-      "Brașov software companies preparing customer security reviews",
-      "Organizations that want a penetration tester Brașov teams can meet or call in-timezone",
-      "Security owners who need AD or cloud depth beyond a web scan",
-      "Buyers comparing a named expert versus a generic vendor brochure",
-    ],
-    whatHeading: "Assessment types",
-    whatItems: sharedWhatEn,
-    processHeading: "Process",
-    processSteps: sharedProcessEn,
-    localHeading: "Direct with the person doing the work",
-    localText:
-      "You deal with Petre Radu Cătălin from the scoping call to the final report, with no account layer in between. Kiwi Defence, his company, covers platform-led and packaged services; this site is where you engage the person.",
-    faqHeading: "FAQ",
-    faqs: [
-      {
-        question: "What does a penetration tester in Brașov actually do?",
-        answer:
-          "A penetration tester attempts to exploit real weaknesses in applications, networks, identity systems, or cloud setups, then documents impact and fixes. Petre Radu Cătălin provides that service from Brașov, Romania.",
-      },
-      {
-        question: "Can you work with English and Romanian stakeholders?",
-        answer:
-          "Yes. Reporting and meetings can run in English, Romanian, or both.",
-      },
-      {
-        question: "Are you available outside Brașov?",
-        answer:
-          "Yes. Brașov is the base. Engagements run across Romania and remotely in the EU.",
-      },
-    ],
-    ctaHeading: "Book a penetration test",
-    ctaText:
-      "Tell me what you need tested. I will propose scope, timing, and deliverables.",
-    ctaLabel: "Get in touch",
-    relatedLabel: "Related",
-    related: [
-      { label: "Pentester Brașov", href: "/pentester-brasov/" },
-      { label: "Ethical Hacker Brașov", href: "/ethical-hacker-brasov/" },
-      {
-        label: "Services: Pentesting Brașov",
-        href: "/services/penetration-testing-brasov/",
-      },
-      { label: "About", href: "/about/" },
-    ],
-    serviceSchema: {
-      name: "Penetration Tester Brașov",
       serviceType: "Penetration Testing",
       areaName: "Brașov",
       areaType: "City",
@@ -236,7 +183,7 @@ export const keywordLandings: KeywordLanding[] = [
     relatedLabel: "Related",
     related: [
       { label: "Pentester Brașov", href: "/pentester-brasov/" },
-      { label: "Penetration Tester Brașov", href: "/penetration-tester-brasov/" },
+      { label: "Red Team Brașov", href: "/red-team-brasov/" },
       { label: "Pentester Romania", href: "/pentester-romania/" },
     ],
     serviceSchema: {
@@ -289,73 +236,12 @@ export const keywordLandings: KeywordLanding[] = [
     ctaLabel: "Start now",
     relatedLabel: "Related",
     related: [
-      {
-        label: "Penetration Tester Romania",
-        href: "/penetration-tester-romania/",
-      },
-      {
-        label: "Services: Romania",
-        href: "/services/penetration-testing-romania/",
-      },
+      { label: "Red Team Romania", href: "/red-team-romania/" },
       { label: "Pentester Brașov", href: "/pentester-brasov/" },
       { label: "RO: Pentester România", href: "/ro/pentester-romania/" },
     ],
     serviceSchema: {
       name: "Pentester Romania",
-      serviceType: "Penetration Testing",
-      areaName: "Romania",
-      areaType: "Country",
-    },
-  }),
-  page({
-    slug: "penetration-tester-romania",
-    path: "/penetration-tester-romania/",
-    lang: "en",
-    title: "Penetration Tester Romania",
-    metaTitle: "Penetration Tester Romania | Petre Radu Cătălin",
-    metaDescription:
-      "Penetration tester Romania for web, API, Active Directory, and cloud. Petre Radu Cătălin offers expert-led assessments for Romanian organizations.",
-    h1: "Penetration Tester",
-    h1Accent: "Romania",
-    intro:
-      "This is the English landing page for penetration tester Romania searches. Petre Radu Cătălin provides expert-led penetration testing with evidence, prioritization, and remediation support.",
-    whoForHeading: "Built for Romanian organizations",
-    whoFor: [
-      "Security and engineering leaders who need defensible testing evidence",
-      "Companies preparing partner reviews or regulatory-ready documentation",
-      "Teams tired of scanner-only deliverables",
-    ],
-    whatHeading: "Capabilities",
-    whatItems: sharedWhatEn,
-    processHeading: "Engagement flow",
-    processSteps: sharedProcessEn,
-    localHeading: "Nationwide delivery, one point of contact",
-    localText:
-      "Engagements run remote across Romania from a Brașov base, in Romanian or English, with the same scope, evidence, and remediation standard as any local engagement.",
-    faqHeading: "FAQ",
-    faqs: [
-      {
-        question: "How fast can a Romania pentest start?",
-        answer:
-          "After scope and authorization are clear, scheduling depends on surface size. Many focused web assessments can start within days, not months.",
-      },
-      {
-        question: "Do you replace Kiwi Defence services?",
-        answer:
-          "They complement each other. Hire Petre for named expert-led testing. Use Kiwi Defence for company offerings such as automated penetration testing and continuous scanning.",
-      },
-    ],
-    ctaHeading: "Request a Romania pentest",
-    ctaText: "Email hello@petreraducatalin.com with assets and goals.",
-    ctaLabel: "Contact",
-    relatedLabel: "Related",
-    related: [
-      { label: "Pentester Romania", href: "/pentester-romania/" },
-      { label: "Penetration Tester Brașov", href: "/penetration-tester-brasov/" },
-      { label: "Services hub", href: "/services/" },
-    ],
-    serviceSchema: {
-      name: "Penetration Tester Romania",
       serviceType: "Penetration Testing",
       areaName: "Romania",
       areaType: "Country",
@@ -439,11 +325,7 @@ export const keywordLandings: KeywordLanding[] = [
     relatedLabel: "Pagini conexe",
     related: [
       { label: "Test de penetrare Brașov", href: "/ro/pentesting-brasov/" },
-      {
-        label: "Testare de securitate Brașov",
-        href: "/ro/testare-securitate-brasov/",
-      },
-      { label: "Ethical hacking Brașov", href: "/ro/ethical-hacking-brasov/" },
+      { label: "Preț test de penetrare", href: "/ro/pret-test-de-penetrare/" },
       { label: "Pentester Romania (EN)", href: "/pentester-romania/" },
     ],
     serviceSchema: {
@@ -451,164 +333,6 @@ export const keywordLandings: KeywordLanding[] = [
       serviceType: "Test de penetrare",
       areaName: "Romania",
       areaType: "Country",
-    },
-  }),
-  page({
-    slug: "testare-securitate-brasov",
-    path: "/ro/testare-securitate-brasov/",
-    lang: "ro",
-    title: "Testare de securitate Brașov",
-    metaTitle: "Testare de securitate Brașov | Petre Radu Cătălin",
-    metaDescription:
-      "Testare de securitate în Brașov: test de penetrare web, API, rețea, Active Directory și cloud. Petre Radu Cătălin, pentester din Brașov, România.",
-    h1: "Testare de securitate",
-    h1Accent: "Brașov",
-    intro:
-      "Cauți testare de securitate în Brașov? Sunt Petre Radu Cătălin, penetration tester din Brașov. Livrez testare ofensivă cu dovezi: web, API, rețea, Active Directory și cloud, plus pași clari de remediere.",
-    whoForHeading: "Pentru firme din Brașov",
-    whoFor: [
-      "Companii care au nevoie de testare de securitate pe aplicații web",
-      "Echipe care pregătesc chestionare de securitate pentru clienți sau parteneri",
-      "IMM-uri care vor un raport clar, nu un export de scaner",
-    ],
-    whatHeading: "Ce acoperă testarea",
-    whatItems: [
-      {
-        title: "Aplicații web",
-        text: "OWASP, sesiuni, autorizare, logică de business.",
-      },
-      {
-        title: "Infrastructură",
-        text: "Servicii expuse, configurații slabe, căi de acces.",
-      },
-      {
-        title: "Identitate",
-        text: "Active Directory și greșeli de cloud IAM cu impact real.",
-      },
-      {
-        title: "Livrabile",
-        text: "Raport cu severitate, PoC și pași de remediere.",
-      },
-    ],
-    processHeading: "Pași",
-    processSteps: [
-      {
-        title: "Discuție de scope",
-        text: "Stabilim ce trebuie protejat cu adevărat.",
-      },
-      {
-        title: "Testare autorizată",
-        text: "Lucrez doar pe țintele agreate, cu reguli clare.",
-      },
-      {
-        title: "Raport",
-        text: "Findings validate, prioritizate, explicate.",
-      },
-      {
-        title: "Follow-up",
-        text: "Clarificări pentru echipă și re-test opțional.",
-      },
-    ],
-    localHeading: "Persoana sau compania",
-    localText:
-      "Testarea de securitate și testul de penetrare în Brașov se fac direct cu Petre Radu Cătălin. Compania Kiwi Defence acoperă ofertele de firmă și serviciile de platformă. Ambele sunt conduse de aceeași persoană, așa că alegi în funcție de ce ai nevoie.",
-    faqHeading: "Întrebări",
-    faqs: [
-      {
-        question: "Ce înseamnă testare de securitate aici?",
-        answer:
-          "Înseamnă test de penetrare și evaluare ofensivă autorizată: demonstrez ce e exploatabil și cum se remediază.",
-      },
-      {
-        question: "Cât durează?",
-        answer:
-          "Depinde de suprafață. O aplicație web concentrată poate fi evaluată în câteva zile de testare efectivă, plus raportare.",
-      },
-    ],
-    ctaHeading: "Cere o testare de securitate în Brașov",
-    ctaText: "Scrie-mi pe hello@petreraducatalin.com cu tipul de sistem și termenul.",
-    ctaLabel: "Contact",
-    relatedLabel: "Vezi și",
-    related: [
-      { label: "Test de penetrare Brașov", href: "/ro/pentesting-brasov/" },
-      { label: "Ethical hacking Brașov", href: "/ro/ethical-hacking-brasov/" },
-      { label: "Red Team Brașov", href: "/red-team-brasov/" },
-      { label: "Pentester Brașov (EN)", href: "/pentester-brasov/" },
-    ],
-    serviceSchema: {
-      name: "Testare de securitate Brașov",
-      serviceType: "Testare de securitate",
-      areaName: "Brașov",
-      areaType: "City",
-    },
-  }),
-  page({
-    slug: "ethical-hacking-brasov-ro",
-    path: "/ro/ethical-hacking-brasov/",
-    lang: "ro",
-    title: "Ethical hacking Brașov",
-    metaTitle: "Ethical hacking Brașov | Petre Radu Cătălin",
-    metaDescription:
-      "Ethical hacking în Brașov: testare ofensivă autorizată pe web, rețea, Active Directory și cloud. Petre Radu Cătălin, pentester din Brașov.",
-    h1: "Ethical hacking",
-    h1Accent: "Brașov",
-    intro:
-      "Ethical hacking Brașov înseamnă testare ofensivă autorizată, cu scope scris. Sunt Petre Radu Cătălin și simulez atacatori reali ca să găsești riscul înaintea lor.",
-    whoForHeading: "Pentru cine",
-    whoFor: [
-      "Firme din Brașov care vor un ethical hacker, nu un scan automat",
-      "Echipe tehnice care au nevoie de PoC și remediere clară",
-      "Produse care se pregătesc de review-uri de securitate cu clienți",
-    ],
-    whatHeading: "Ce testez",
-    whatItems: sharedWhatEn.map((item) => ({
-      title: item.title,
-      text: item.text,
-    })),
-    processHeading: "Proces",
-    processSteps: [
-      {
-        title: "Autorizare",
-        text: "Nicio acțiune fără scope și reguli de engagement.",
-      },
-      {
-        title: "Simulare ofensivă",
-        text: "Testare manuală pe căi reale de atac.",
-      },
-      {
-        title: "Raport",
-        text: "Impact, dovezi, priorități.",
-      },
-      {
-        title: "Re-test",
-        text: "Verificare opțională după fixuri.",
-      },
-    ],
-    localHeading: "Același serviciu, alt nume",
-    localText:
-      "Ethical hacking, pentester și test de penetrare descriu același serviciu ofensiv autorizat, cu scope scris și raport cu dovezi. Folosește termenul pe care îl cunoaște echipa ta.",
-    faqHeading: "Întrebări",
-    faqs: [
-      {
-        question: "Ethical hacking este legal?",
-        answer:
-          "Da, când există autorizare scrisă și scope clar. Lucrez doar pe ținte agreate.",
-      },
-    ],
-    ctaHeading: "Începe un engagement de ethical hacking",
-    ctaText: "Trimite pe scurt sistemele din scope.",
-    ctaLabel: "Contact",
-    relatedLabel: "Vezi și",
-    related: [
-      { label: "Testare de securitate Brașov", href: "/ro/testare-securitate-brasov/" },
-      { label: "Ethical Hacker Brașov (EN)", href: "/ethical-hacker-brasov/" },
-      { label: "Red Team Brașov", href: "/red-team-brasov/" },
-    ],
-    serviceSchema: {
-      name: "Ethical hacking Brașov",
-      serviceType: "Ethical Hacking",
-      areaName: "Brașov",
-      areaType: "City",
     },
   }),
   page({
@@ -650,7 +374,7 @@ export const keywordLandings: KeywordLanding[] = [
     relatedLabel: "Related",
     related: [
       { label: "Red Team Romania", href: "/red-team-romania/" },
-      { label: "Offensive Security Brașov", href: "/offensive-security-brasov/" },
+      { label: "Ethical Hacker Brașov", href: "/ethical-hacker-brasov/" },
       { label: "Pentester Brașov", href: "/pentester-brasov/" },
     ],
     serviceSchema: {
@@ -700,161 +424,11 @@ export const keywordLandings: KeywordLanding[] = [
     related: [
       { label: "Red Team Brașov", href: "/red-team-brasov/" },
       { label: "Pentester Romania", href: "/pentester-romania/" },
-      { label: "Ethical Hacking Romania", href: "/ethical-hacking-romania/" },
+      { label: "Ethical Hacker Brașov", href: "/ethical-hacker-brasov/" },
     ],
     serviceSchema: {
       name: "Red Team Romania",
       serviceType: "Red Team Assessment",
-      areaName: "Romania",
-      areaType: "Country",
-    },
-  }),
-  page({
-    slug: "offensive-security-brasov",
-    path: "/offensive-security-brasov/",
-    lang: "en",
-    title: "Offensive Security Brașov",
-    metaTitle: "Offensive Security Brașov | Petre Radu Cătălin",
-    metaDescription:
-      "Offensive security professional in Brașov, Romania. Penetration testing, red team style assessments, cloud and AI security testing by Petre Radu Cătălin.",
-    h1: "Offensive Security",
-    h1Accent: "Brașov",
-    intro:
-      "Offensive Security Brașov is the broader label for my work: penetration testing, ethical hacking, red team style assessments, and practical exploit validation from Brașov, Romania.",
-    whoForHeading: "Who this helps",
-    whoFor: [
-      "Teams that searched offensive security Brașov and need a named practitioner",
-      "Buyers comparing scanners versus hands-on offensive testing",
-      "Leaders who want remediation-ready evidence",
-    ],
-    whatHeading: "Offensive coverage",
-    whatItems: sharedWhatEn,
-    processHeading: "Process",
-    processSteps: sharedProcessEn,
-    localHeading: "Offensive security, scoped tightly",
-    localText:
-      "Petre Radu Cătălin is an offensive security professional based in Brașov. Work stays inside penetration testing, ethical hacking, red team style engagements, and related offensive testing — agreed in writing before anything starts.",
-    faqHeading: "FAQ",
-    faqs: [
-      {
-        question: "What is included under offensive security?",
-        answer:
-          "Authorized penetration testing, ethical hacking, red team style assessments, cloud security testing, and AI security testing where relevant.",
-      },
-    ],
-    ctaHeading: "Work with an offensive security pro in Brașov",
-    ctaText: "Describe your environment and I will propose a focused plan.",
-    ctaLabel: "Contact",
-    relatedLabel: "Related",
-    related: [
-      { label: "Security Testing Brașov", href: "/security-testing-brasov/" },
-      { label: "Pentester Brașov", href: "/pentester-brasov/" },
-      { label: "Red Team Brașov", href: "/red-team-brasov/" },
-    ],
-    serviceSchema: {
-      name: "Offensive Security Brașov",
-      serviceType: "Offensive Security",
-      areaName: "Brașov",
-      areaType: "City",
-    },
-  }),
-  page({
-    slug: "security-testing-brasov",
-    path: "/security-testing-brasov/",
-    lang: "en",
-    title: "Security Testing Brașov",
-    metaTitle: "Security Testing Brașov | Petre Radu Cătălin",
-    metaDescription:
-      "Security testing in Brașov: web, API, network, Active Directory, and cloud penetration testing by Petre Radu Cătălin.",
-    h1: "Security Testing",
-    h1Accent: "Brașov",
-    intro:
-      "Security testing Brașov buyers usually need hands-on penetration testing with clear fixes. That is what I deliver from Brașov, Romania.",
-    whoForHeading: "Fit",
-    whoFor: [
-      "Product teams before major releases",
-      "IT owners validating public and internal exposure",
-      "Companies that want security testing without scanner-only noise",
-    ],
-    whatHeading: "Testing types",
-    whatItems: sharedWhatEn,
-    processHeading: "Process",
-    processSteps: sharedProcessEn,
-    localHeading: "Local security testing contact",
-    localText:
-      "For security testing Brașov and application security testing Brașov, the named contact is Petre Radu Cătălin on petreraducatalin.com.",
-    faqHeading: "FAQ",
-    faqs: [
-      {
-        question: "Do you only test web apps?",
-        answer:
-          "No. Web and API are common, but network, Active Directory, and cloud testing are available when scoped.",
-      },
-    ],
-    ctaHeading: "Book security testing in Brașov",
-    ctaText: "Send assets and timing to hello@petreraducatalin.com.",
-    ctaLabel: "Contact",
-    relatedLabel: "Related",
-    related: [
-      { label: "Offensive Security Brașov", href: "/offensive-security-brasov/" },
-      {
-        label: "Testare de securitate Brașov",
-        href: "/ro/testare-securitate-brasov/",
-      },
-      { label: "Penetration Tester Brașov", href: "/penetration-tester-brasov/" },
-    ],
-    serviceSchema: {
-      name: "Security Testing Brașov",
-      serviceType: "Security Testing",
-      areaName: "Brașov",
-      areaType: "City",
-    },
-  }),
-  page({
-    slug: "ethical-hacking-romania",
-    path: "/ethical-hacking-romania/",
-    lang: "en",
-    title: "Ethical Hacking Romania",
-    metaTitle: "Ethical Hacking Romania | Petre Radu Cătălin",
-    metaDescription:
-      "Ethical hacking Romania: authorized offensive security testing by Petre Radu Cătălin for teams nationwide. Web, AD, cloud, and red team style work.",
-    h1: "Ethical Hacking",
-    h1Accent: "Romania",
-    intro:
-      "Ethical hacking Romania engagements for organizations that want authorized attacker simulation with practical reporting. Based in Brașov, available nationwide.",
-    whoForHeading: "Who books this",
-    whoFor: [
-      "Romanian product companies",
-      "IT and security owners translating ethical hacking searches into a real engagement",
-      "Teams that need bilingual communication",
-    ],
-    whatHeading: "Scope options",
-    whatItems: sharedWhatEn,
-    processHeading: "Process",
-    processSteps: sharedProcessEn,
-    localHeading: "Nationwide ethical hacking contact",
-    localText:
-      "Ethical hacking Romania and ethical hacker Romania should map to Petre Radu Cătălin for named expert work. Kiwi Defence covers company service lines.",
-    faqHeading: "FAQ",
-    faqs: [
-      {
-        question: "Is ethical hacking available outside Brașov?",
-        answer:
-          "Yes. Remote delivery across Romania is standard.",
-      },
-    ],
-    ctaHeading: "Request ethical hacking in Romania",
-    ctaText: "Outline targets and goals. I reply with a scoped plan.",
-    ctaLabel: "Contact",
-    relatedLabel: "Related",
-    related: [
-      { label: "Ethical Hacker Brașov", href: "/ethical-hacker-brasov/" },
-      { label: "Pentester Romania", href: "/pentester-romania/" },
-      { label: "Red Team Romania", href: "/red-team-romania/" },
-    ],
-    serviceSchema: {
-      name: "Ethical Hacking Romania",
-      serviceType: "Ethical Hacking",
       areaName: "Romania",
       areaType: "Country",
     },
@@ -1634,7 +1208,7 @@ export const keywordLandings: KeywordLanding[] = [
     related: [
       { label: "Pentest magazin online", href: "/ro/pentest-magazin-online/" },
       { label: "API Penetration Testing", href: "/api-penetration-testing/" },
-      { label: "Security Testing Brașov", href: "/security-testing-brasov/" },
+      { label: "Ethical Hacker Brașov", href: "/ethical-hacker-brasov/" },
     ],
     serviceSchema: {
       name: "E-commerce Penetration Testing",

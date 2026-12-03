@@ -1,6 +1,6 @@
 ---
 title: "From Web App to Domain Admin: A Red Team Playbook"
-date: "2026-05-18"
+date: "2026-09-12"
 excerpt: "A practical, phase-by-phase breakdown of how a single web application flaw can be chained into full Active Directory compromise - and the detection gaps that let it happen."
 tags: ["Penetration Testing","Red Team","Active Directory","CTF Writeups"]
 readTime: "9 min read"

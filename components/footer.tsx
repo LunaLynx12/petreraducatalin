@@ -88,7 +88,7 @@ export function Footer() {
               ))}
               <li>
                 <Link
-                  href="/projects"
+                  href="/projects/"
                   className="text-sm text-night-muted transition-colors hover:text-night-text"
                 >
                   Case studies
@@ -96,7 +96,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/about"
+                  href="/about/"
                   className="text-sm text-night-muted transition-colors hover:text-night-text"
                 >
                   Full biography

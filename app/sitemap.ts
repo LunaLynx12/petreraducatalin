@@ -4,13 +4,20 @@ import { getAllPosts } from "@/lib/posts";
 import { collaborators } from "@/data/collaborators";
 import { allServicePages } from "@/data/services";
 import { keywordLandings } from "@/data/seo-pages";
-import { allServedCities, servedCountries } from "@/data/locations";
+import { servedCountries } from "@/data/locations";
+import redirects from "@/data/redirects.json";
 
 export const dynamic = "force-static";
+
+const isRedirected = (path: string) =>
+  Object.prototype.hasOwnProperty.call(redirects, path);
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date().toISOString();
 
+  // Only canonical, indexable pages belong in the sitemap. Redirecting URLs and
+  // noindexed city pages are deliberately excluded so Google gets one clear
+  // signal per intent.
   const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: `${siteConfig.url}/`,
@@ -23,12 +30,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: "weekly",
       priority: 0.98,
-    },
-    {
-      url: `${siteConfig.url}/for-ai/`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
     },
     {
       url: `${siteConfig.url}/locations/`,
@@ -56,34 +57,34 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  const serviceRoutes: MetadataRoute.Sitemap = allServicePages.map((page) => ({
-    url: `${siteConfig.url}${page.path}`,
-    lastModified: now,
-    changeFrequency: "weekly" as const,
-    priority: 0.96,
-  }));
+  const serviceRoutes: MetadataRoute.Sitemap = allServicePages
+    .filter((page) => !isRedirected(page.path))
+    .map((page) => ({
+      url: `${siteConfig.url}${page.path}`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.96,
+    }));
 
-  const keywordRoutes: MetadataRoute.Sitemap = keywordLandings.map((page) => ({
-    url: `${siteConfig.url}${page.path}`,
-    lastModified: now,
-    changeFrequency: "weekly" as const,
-    priority: 0.97,
-  }));
+  const keywordRoutes: MetadataRoute.Sitemap = keywordLandings
+    .filter((page) => !isRedirected(page.path))
+    .map((page) => ({
+      url: `${siteConfig.url}${page.path}`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.97,
+    }));
 
-  const locationRoutes: MetadataRoute.Sitemap = [
-    ...servedCountries.map((country) => ({
+  // Country hubs stay indexable. City pages are noindexed until they have
+  // genuine, verifiable local proof.
+  const locationRoutes: MetadataRoute.Sitemap = servedCountries
+    .filter((country) => !isRedirected(country.path))
+    .map((country) => ({
       url: `${siteConfig.url}${country.path}`,
       lastModified: now,
       changeFrequency: "weekly" as const,
       priority: 0.93,
-    })),
-    ...allServedCities.map((city) => ({
-      url: `${siteConfig.url}${city.path}`,
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.9,
-    })),
-  ];
+    }));
 
   const blogRoutes: MetadataRoute.Sitemap = getAllPosts().map((post) => ({
     url: `${siteConfig.url}/blog/${post.slug}/`,

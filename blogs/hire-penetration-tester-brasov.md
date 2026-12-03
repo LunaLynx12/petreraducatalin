@@ -75,4 +75,4 @@ Walk away, or renegotiate hard, if you hear:
 5. Confirm critical-finding escalation path.
 6. Book a short re-test after remediation.
 
-If you want a named **penetration tester Brașov** companies can contact directly, start from the [Brașov pentesting page](/services/penetration-testing-brasov/) or the [contact form](/#contact).
+If you want a named **penetration tester Brașov** companies can contact directly, start from the [Brașov pentesting page](/pentester-brasov/) or the [contact form](/#contact).

@@ -48,11 +48,17 @@ const pages = htmlFiles.map((file) => {
     ogImage: grab(/<meta property="og:image" content="([^"]*)"/),
     ldBlocks: [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => m[1]),
     imgsMissingAlt: count(/<img(?![^>]*\balt=)[^>]*>/g),
+    redirect:
+      /data-redirect="true"/.test(html) ||
+      /http-equiv="refresh"/i.test(html),
+    noindex: /<meta name="robots" content="[^"]*noindex/i.test(html),
   };
 });
 
 // --- per-page checks -------------------------------------------------------
 for (const p of pages) {
+  // Redirect stubs are generated intentionally and are not indexable documents.
+  if (p.redirect) continue;
   if (!p.title) fail(`${p.rel}: missing <title>`);
   if (!p.description) fail(`${p.rel}: missing meta description`);
   if (!p.canonical) fail(`${p.rel}: missing canonical`);
@@ -86,7 +92,7 @@ for (const p of pages) {
 for (const field of ["title", "description"]) {
   const seen = new Map();
   for (const p of pages) {
-    if (is404(p.rel)) continue;
+    if (is404(p.rel) || p.redirect) continue;
     const value = p[field];
     if (!value) continue;
     seen.set(value, [...(seen.get(value) ?? []), p.rel]);
@@ -123,7 +129,7 @@ if (!fs.existsSync(sitemapPath)) {
     urls.map((u) => u.replace(/^https?:\/\/[^/]+/, "").replace(/\/$/, "") || "/")
   );
   for (const p of pages) {
-    if (is404(p.rel)) continue;
+    if (is404(p.rel) || p.redirect || p.noindex) continue;
     const key = p.route.replace(/\/$/, "") || "/";
     if (!inSitemap.has(key)) fail(`${p.rel}: page missing from sitemap.xml`);
   }
