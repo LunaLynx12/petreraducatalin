@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, MapPin } from "lucide-react";
 import { siteConfig } from "@/data/site";
-import { clientMentions, servedCountries } from "@/data/locations";
+import { servedCountries } from "@/data/locations";
 import { Reveal } from "@/components/reveal";
 import { PageHero } from "@/components/page-hero";
 import { Breadcrumbs } from "@/components/breadcrumbs";
@@ -98,25 +98,6 @@ export default function LocationsHubPage() {
             </Reveal>
           ))}
         </div>
-
-        <Reveal delay={0.2} className="mt-16 md:mt-20">
-          <h2 className="font-serif text-2xl leading-tight tracking-[-0.01em] text-ink md:text-3xl">
-            Snapshot from satisfied clients
-          </h2>
-          <ul className="mt-6 border-t border-line">
-            {clientMentions.map((c) => (
-              <li
-                key={`${c.city}-${c.role}`}
-                className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-line py-3 text-sm"
-              >
-                <span className="text-ink">{c.role}</span>
-                <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-accent">
-                  {c.city}, {c.country}
-                </span>
-              </li>
-            ))}
-          </ul>
-        </Reveal>
       </div>
     </article>
   );

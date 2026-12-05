@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { siteConfig, SERVICE_LINKS } from "@/data/site";
 import { keywordLandings } from "@/data/seo-pages";
+import redirects from "@/data/redirects.json";
 import { Reveal } from "@/components/reveal";
 import { PageHero } from "@/components/page-hero";
 
@@ -26,17 +27,22 @@ const extraDescriptions: Record<string, string> = {
     "Penetration testing for teams in Helsinki, Espoo, and Tampere. Remote-first from Brașov, EU-friendly collaboration.",
 };
 
+const isRedirected = (href: string) =>
+  Object.prototype.hasOwnProperty.call(redirects, href);
+
 const hubs = [
-  ...SERVICE_LINKS.map((l) => ({
+  ...SERVICE_LINKS.filter((l) => !isRedirected(l.href)).map((l) => ({
     href: l.href,
     title: l.label,
     text: extraDescriptions[l.href] ?? l.label,
   })),
-  ...keywordLandings.map((p) => ({
-    href: p.path,
-    title: p.title,
-    text: p.metaDescription,
-  })),
+  ...keywordLandings
+    .filter((p) => !isRedirected(p.path))
+    .map((p) => ({
+      href: p.path,
+      title: p.title,
+      text: p.metaDescription,
+    })),
 ];
 
 const uniqueHubs = Array.from(

@@ -89,7 +89,7 @@ export default async function PostPage({ params }: PostPageProps) {
       <JsonLd data={articleJsonLd} />
       <div className="container max-w-3xl pb-20 pt-32 md:pb-28 md:pt-40">
         <Link
-          href="/blog"
+          href="/blog/"
           className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-muted transition-colors hover:text-accent"
         >
           <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />

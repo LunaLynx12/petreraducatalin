@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { SectionHeader } from "@/components/section-header";
 import { Reveal } from "@/components/reveal";
-import { clientMentions, servedCountries } from "@/data/locations";
+import { getCityPath, servedCountries } from "@/data/locations";
 
 export function ClientsLocationsSection() {
   return (
@@ -45,7 +45,7 @@ export function ClientsLocationsSection() {
                   {country.cities.map((city) => (
                     <li key={city.slug}>
                       <Link
-                        href={`${country.path}${city.slug}/`}
+                        href={getCityPath(country, city)}
                         className="group inline-flex items-center gap-2 text-sm text-body transition-colors hover:text-accent"
                       >
                         <span
@@ -61,24 +61,6 @@ export function ClientsLocationsSection() {
                   ))}
                 </ul>
               </div>
-            </Reveal>
-          ))}
-        </div>
-
-        <div className="mt-16 grid gap-x-8 gap-y-10 md:grid-cols-2 xl:grid-cols-3">
-          {clientMentions.slice(0, 6).map((item, i) => (
-            <Reveal key={`${item.city}-${item.role}`} delay={0.03 * i}>
-              <figure className="border-t border-line pt-5">
-                <blockquote className="text-pretty font-serif text-xl leading-snug text-ink">
-                  “{item.quote}”
-                </blockquote>
-                <figcaption className="mt-4 font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
-                  <span className="block text-body">{item.role}</span>
-                  <span className="mt-1 block text-accent">
-                    {item.city}, {item.country}
-                  </span>
-                </figcaption>
-              </figure>
             </Reveal>
           ))}
         </div>

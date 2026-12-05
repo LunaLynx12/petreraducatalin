@@ -261,6 +261,18 @@ export function getCountryBySlug(slug: string) {
   return servedCountries.find((c) => c.slug === slug);
 }
 
+/**
+ * Canonical path for a city link. Brașov has its own dedicated landing page, so
+ * its former /locations/romania/brasov/ URL is a redirect and must not be
+ * linked to internally.
+ */
+export function getCityPath(country: ServedCountry, city: ServedCity): string {
+  if (country.slug === "romania" && city.slug === "brasov") {
+    return "/pentester-brasov/";
+  }
+  return `${country.path}${city.slug}/`;
+}
+
 export function getCity(countrySlug: string, citySlug: string) {
   const country = getCountryBySlug(countrySlug);
   if (!country) return null;

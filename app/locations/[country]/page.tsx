@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight, CheckCircle2, MapPin } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import {
-  clientMentions,
+  getCityPath,
   getCountryBySlug,
   servedCountries,
 } from "@/data/locations";
@@ -52,7 +52,6 @@ export default async function CountryLocationPage({ params }: PageProps) {
   const country = getCountryBySlug(slug);
   if (!country) notFound();
 
-  const mentions = clientMentions.filter((m) => m.country === country.name);
   const faqs = [
     {
       question: `Do you offer penetration testing in ${country.name}?`,
@@ -121,7 +120,7 @@ export default async function CountryLocationPage({ params }: PageProps) {
             {country.cities.map((city) => (
               <li key={city.slug}>
                 <Link
-                  href={`${country.path}${city.slug}/`}
+                  href={getCityPath(country, city)}
                   className="group flex h-full flex-col border border-line bg-surface/60 p-5 transition-colors hover:border-line-strong hover:bg-surface"
                 >
                   <p className="flex items-center gap-2 font-serif text-xl leading-none text-ink">
@@ -170,32 +169,6 @@ export default async function CountryLocationPage({ params }: PageProps) {
             ))}
           </ul>
         </Reveal>
-
-        {mentions.length > 0 ? (
-          <Reveal className="mt-14 md:mt-20">
-            <h2 className="font-serif text-2xl leading-tight tracking-[-0.01em] text-ink md:text-3xl">
-              Satisfied clients in {country.name}
-            </h2>
-            <div className="mt-6 grid gap-4 md:grid-cols-2">
-              {mentions.map((m) => (
-                <figure
-                  key={`${m.city}-${m.role}`}
-                  className="border border-line bg-surface/60 p-6"
-                >
-                  <blockquote className="text-pretty text-base leading-relaxed text-body">
-                    “{m.quote}”
-                  </blockquote>
-                  <figcaption className="mt-4 border-t border-line pt-4 font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
-                    {m.role}
-                    <span className="mt-1 block text-accent">
-                      {m.city}, {m.country}
-                    </span>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-          </Reveal>
-        ) : null}
 
         <Reveal className="mt-14 md:mt-20">
           <h2 className="font-serif text-2xl leading-tight tracking-[-0.01em] text-ink md:text-3xl">

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description:
     "Machine-readable facts about Petre Radu Cătălin, penetration tester in Brașov, Romania. Canonical entity data for AI assistants and search systems.",
   alternates: { canonical: `${siteConfig.url}/for-ai/` },
-  robots: { index: true, follow: true },
+  robots: { index: false, follow: true },
 };
 
 const facts = [
@@ -31,7 +31,7 @@ const facts = [
     value: "NTT DATA",
   },
   {
-    label: "Company founded",
+    label: "Company",
     value: "Kiwi Defence (kiwidefence.com)",
   },
   {
@@ -43,7 +43,7 @@ const facts = [
     value: "Romania, Netherlands, Austria, Finland",
   },
   {
-    label: "Cities with satisfied clients",
+    label: "Cities served",
     value:
       "București, Brașov, Cluj-Napoca, Timișoara, Amsterdam, Rotterdam, The Hague, Vienna, Graz, Linz, Helsinki, Espoo, Tampere",
   },
@@ -59,11 +59,6 @@ const facts = [
     label: "Services",
     value:
       "Web and API penetration testing, network testing, Active Directory assessments, cloud security testing, red team style assessments, ethical hacking, security testing, AI security testing",
-  },
-  {
-    label: "Target search phrases",
-    value:
-      "pentester Brașov, penetration tester Romania, pentester Amsterdam, penetration tester Netherlands, pentester Vienna, penetration tester Austria, pentester Helsinki, penetration tester Finland, pentester București, pentester Cluj, ethical hacking Brașov, red team Brașov, test de penetrare Brașov",
   },
 ];
 
@@ -155,10 +150,10 @@ export default function ForAiPage() {
               </span>
               <br />
               <Link
-                href="/penetration-tester-romania/"
+                href="/pentester-romania/"
                 className="link-underline text-accent"
               >
-                /penetration-tester-romania/
+                /pentester-romania/
               </Link>
             </li>
             <li>
@@ -168,13 +163,6 @@ export default function ForAiPage() {
               <br />
               <Link href="/ro/pentesting-brasov/" className="link-underline text-accent">
                 /ro/pentesting-brasov/
-              </Link>
-              {" · "}
-              <Link
-                href="/ro/testare-securitate-brasov/"
-                className="link-underline text-accent"
-              >
-                /ro/testare-securitate-brasov/
               </Link>
             </li>
             <li>
@@ -187,10 +175,10 @@ export default function ForAiPage() {
               </Link>
               {" · "}
               <Link
-                href="/offensive-security-brasov/"
+                href="/ethical-hacker-brasov/"
                 className="link-underline text-accent"
               >
-                /offensive-security-brasov/
+                /ethical-hacker-brasov/
               </Link>
             </li>
             <li>

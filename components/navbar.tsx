@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ArrowUpRight, Menu, X } from "lucide-react";
+import { ArrowUpRight, Menu, Phone, X } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
 
@@ -231,10 +231,19 @@ export function Navbar() {
                   Start a project
                   <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
-                <div className="mt-5 flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
+                <div className="mt-5 flex items-center justify-between gap-4 font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
                   <span>{siteConfig.location.label}</span>
                   <a href={`mailto:${siteConfig.email}`} className="hover:text-ink">
                     {siteConfig.email}
+                  </a>
+                  <a
+                    href="https://wa.me/40773280792"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-ink flex items-center gap-1"
+                  >
+                    <Phone className="h-3 w-3" />
+                    0773 280 792
                   </a>
                 </div>
               </div>
