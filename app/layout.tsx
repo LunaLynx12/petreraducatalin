@@ -78,6 +78,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <meta
+          name="business-profile-verification"
+          content="s9DSwtH6VWXDSxu6PtL3WH1_X7ER6VIVsGyyi6CHvYA"
+        />
         {fontPreloads.map((href) => (
           <link
             key={href}
