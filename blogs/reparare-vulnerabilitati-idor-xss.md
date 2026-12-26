@@ -1,7 +1,8 @@
 ---
-title: "Cum se repară vulnerabilități IDOR și XSS (ghid practic)"
+title: "Cum repari IDOR și XSS după pentest"
+titleTag: "Cum repari IDOR și XSS după pentest | Ghid practic"
 date: "2026-10-22"
-excerpt: "Pași concreți pentru a remedia IDOR (Broken Object Level Authorization) și XSS după un pentest: cauze, fix-uri și cum verifici că riscul e închis."
+excerpt: "Pași concreți pentru a remedia IDOR și XSS după un pentest: cauze, fix-uri și cum verifici că riscul este închis."
 tags: ["IDOR","XSS","Remediere","Application Security"]
 readTime: "9 min read"
 cover: "/images/blog/reparare-vulnerabilitati-idor-xss.png"

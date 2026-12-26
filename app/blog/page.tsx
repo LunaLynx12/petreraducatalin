@@ -3,16 +3,30 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Rss } from "lucide-react";
 import { siteConfig } from "@/data/site";
+import { ogImages } from "@/lib/metadata";
 import { getAllPosts, getAllTags } from "@/lib/posts";
 import { Reveal } from "@/components/reveal";
 import { PageHero } from "@/components/page-hero";
+import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Badge } from "@/components/ui/badge";
 import { formatDate } from "@/lib/utils";
 
+const blogMetaDescription =
+  "Practical write-ups on penetration testing, web and cloud security, AI/LLM security, and remediation from Petre Radu Cătălin in Brașov, Romania.";
+
 export const metadata: Metadata = {
-  title: "Blog - Insights from Petre Radu Cătălin",
-  description: `Technical blog by Petre Radu Cătălin (Petre Radu) - penetration testing write-ups, cloud security findings, AI security evaluations, and CTF writeups.`,
+  title: {
+    absolute: "Pentesting & Security Notes | Petre Radu Cătălin",
+  },
+  description: blogMetaDescription,
   alternates: { canonical: `${siteConfig.url}/blog/` },
+  openGraph: {
+    type: "website",
+    url: `${siteConfig.url}/blog/`,
+    title: "Pentesting & Security Notes | Petre Radu Cătălin",
+    description: blogMetaDescription,
+    images: ogImages,
+  },
 };
 
 export default function BlogPage() {
@@ -22,6 +36,7 @@ export default function BlogPage() {
   return (
     <article>
       <PageHero
+        breadcrumbs={<Breadcrumbs items={[{ name: "Blog" }]} />}
         eyebrow="Writing"
         title={
           <>
@@ -29,7 +44,7 @@ export default function BlogPage() {
             <em className="italic text-clay">Petre Radu Cătălin</em>
           </>
         }
-        description="Technical write-ups on offensive security, cloud threats, and AI security — lessons from real engagements, published for the community."
+        description="Practical write-ups on offensive security, cloud threats, AI security, and remediation steps teams can apply."
         meta={
           <>
             <span>{posts.length} articles</span>

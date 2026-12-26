@@ -3,6 +3,7 @@ export interface Collaborator {
   name: string;
   company: string;
   headline: string;
+  metaTitle: string;
   title: string;
   specialty: string;
   image: string;
@@ -18,11 +19,12 @@ export const collaborators: Collaborator[] = [
     name: "Marius Galmati",
     company: "BITUP Technology",
     headline: "Founder, BITUP · Cybersecurity & Compliance Consultant",
+    metaTitle: "Marius Galmati | Founder, BITUP & Compliance Consultant",
     title: "IT & Cybersecurity Consultant",
     specialty: "IT governance, cyber risk management, ISO 27001 / NIS2 readiness, security controls",
     image: "/images/Marius.webp",
     description:
-      "Ten+ years across systems, IT infrastructure, and ISO 27001 audit readiness; brings IT governance, cyber risk, and NIS2 compliance expertise to governance-heavy engagements.",
+      "Marius Galmati is a cybersecurity and compliance consultant with 10+ years in IT, focused on ISO 27001 readiness, NIS2, IT governance, and security controls.",
     bio: [
       "Marius Galmati has over ten years of experience in IT, built across local companies and a US Fortune 500 corporation. His professional path blends hands-on systems and IT infrastructure management with information security, governance, and compliance.",
       "He was part of the team that prepared the ISO 27001 audit, contributing to documentation and procedures, security controls implementation, and the development of business continuity plans. Direct involvement in infrastructure protection and internal process definition gave him an integrated perspective on the relationship between technology, risk, and organizational responsibility.",

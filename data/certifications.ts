@@ -17,6 +17,21 @@ export const certifications: Certification[] = [
     icon: "ine",
   },
   {
+    name: "Penetration Tester Level 1 (PT1)",
+    issuer: "TryHackMe",
+    icon: "tryhackme",
+  },
+  {
+    name: "Certified Red Team Operator (CRTO)",
+    issuer: "Zero-Point Security",
+    icon: "zeropoint",
+  },
+  {
+    name: "Burp Suite Certified Practitioner (BSCP)",
+    issuer: "PortSwigger",
+    icon: "portswigger",
+  },
+  {
     name: "OpenAI Cyber Practitioner",
     issuer: "OpenAI · PartnerU",
     icon: "openai",

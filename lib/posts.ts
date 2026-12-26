@@ -7,6 +7,7 @@ import html from "remark-html";
 export interface Post {
   slug: string;
   title: string;
+  titleTag: string;
   date: string;
   excerpt: string;
   tags: string[];
@@ -37,6 +38,7 @@ function parsePost(slug: string): Post | null {
   return {
     slug,
     title: data.title ?? slug,
+    titleTag: data.titleTag ?? data.title ?? slug,
     date: data.date ?? "",
     excerpt: data.excerpt ?? "",
     tags: (data.tags as string[]) ?? [],

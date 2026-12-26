@@ -1,5 +1,6 @@
 ---
-title: "Ghid practic: securitate AWS și Azure înainte de un pentest"
+title: "Securitate AWS și Azure înainte de pentest"
+titleTag: "Securitate AWS și Azure înainte de pentest | Petre Radu"
 date: "2026-10-24"
 excerpt: "Checklist ofensiv pentru AWS și Azure: IAM, storage public, secrete, logging. Ce să repari înainte să angajezi un pentester."
 tags: ["AWS","Azure","Cloud Security","Ghid"]

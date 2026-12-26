@@ -51,6 +51,33 @@ export function buildPersonJsonLd() {
           name: "INE / eLearnSecurity",
         },
       },
+      {
+        "@type": "EducationalOccupationalCredential",
+        name: "Penetration Tester Level 1 (PT1)",
+        credentialCategory: "Professional Certification",
+        recognizedBy: {
+          "@type": "Organization",
+          name: "TryHackMe",
+        },
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        name: "Certified Red Team Operator (CRTO)",
+        credentialCategory: "Professional Certification",
+        recognizedBy: {
+          "@type": "Organization",
+          name: "Zero-Point Security",
+        },
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        name: "Burp Suite Certified Practitioner (BSCP)",
+        credentialCategory: "Professional Certification",
+        recognizedBy: {
+          "@type": "Organization",
+          name: "PortSwigger",
+        },
+      },
     ],
     sameAs: [
       siteConfig.social.linkedin,
@@ -123,31 +150,17 @@ export function buildPersonJsonLd() {
 
 export function buildProfessionalServiceJsonLd() {
   return {
+    "@context": "https://schema.org",
     "@type": ["ProfessionalService", "LocalBusiness"],
     "@id": SERVICE_ID,
     name: "Petre Radu Cătălin - Offensive Security Professional",
-    alternateName: [
-      "Pentester Brașov",
-      "Penetration Tester Brașov",
-      "Pentester Romania",
-      "Test de penetrare Brașov",
-      "Testare de securitate Brașov",
-      "Ethical Hacking Brașov",
-      "Firme pentesting România",
-      "Pret test de penetrare",
-    ],
     description:
-      "Servicii profesionale de penetration testing, testare de securitate, ethical hacking și Red Teaming în Brașov și România. Web, API, magazin online, rețea internă, Active Directory și cloud. Petre Radu Cătălin, Penetration Tester la NTT DATA, alumni Universitatea Transilvania din Brașov.",
+      "Offensive security services from Brașov, Romania: web, API, e-commerce, internal network, Active Directory, cloud, and AI/LLM penetration testing. Provider: Petre Radu Cătălin, Penetration Tester at NTT DATA and founder of Kiwi Defence.",
     url: siteConfig.url,
     email: siteConfig.email,
     image: `${siteConfig.url}/images/og.png`,
     logo: `${siteConfig.url}/images/Profile.webp`,
-    priceRange: "$$$",
-    currenciesAccepted: "EUR, RON",
-    paymentAccepted: "Invoice",
     provider: { "@id": PERSON_ID },
-    founder: { "@id": PERSON_ID },
-    employee: { "@id": PERSON_ID },
     areaServed: buildAreaServedSchema(),
     serviceType: [
       "Penetration Testing",
@@ -157,57 +170,10 @@ export function buildProfessionalServiceJsonLd() {
       "Internal Network Penetration Testing",
       "Active Directory Security Assessment",
       "Cloud Security Testing",
+      "AI / LLM Security Testing",
       "Red Team Assessment",
-      "Ethical Hacking",
-      "Security Testing",
       "NIS2 readiness security testing",
     ],
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: "Penetration testing services",
-      itemListElement: [
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "Web & API penetration testing",
-            url: `${siteConfig.url}/ro/testare-securitate-aplicatie-web/`,
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "E-commerce / magazin online pentest",
-            url: `${siteConfig.url}/ro/pentest-magazin-online/`,
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "API vulnerability verification",
-            url: `${siteConfig.url}/ro/verificare-vulnerabilitati-api/`,
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "Internal network security testing",
-            url: `${siteConfig.url}/ro/testare-securitate-retea-interna/`,
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "NIS2 readiness security testing Brașov",
-            url: `${siteConfig.url}/ro/nis2-testare-securitate-brasov/`,
-          },
-        },
-      ],
-    },
     knowsAbout: [
       "OWASP Top 10",
       "OWASP ASVS",
@@ -215,10 +181,7 @@ export function buildProfessionalServiceJsonLd() {
       "PTES",
       "MITRE ATT&CK",
       "NIS2 readiness themes",
-      "Shopify security testing",
-      "WooCommerce security testing",
       "API security",
-      "Pret test de penetrare",
     ],
     address: {
       "@type": "PostalAddress",
@@ -231,24 +194,29 @@ export function buildProfessionalServiceJsonLd() {
       latitude: 45.6427,
       longitude: 25.5887,
     },
-    openingHoursSpecification: {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-      ],
-      opens: "09:00",
-      closes: "18:00",
-    },
     sameAs: [
       siteConfig.social.linkedin,
       siteConfig.social.github,
       siteConfig.social.site,
       siteConfig.social.kiwi,
     ],
+  };
+}
+
+/** ProfilePage wrapper for the About page; the Person node is shared with the root graph. */
+export function buildProfilePageJsonLd(opts: {
+  url: string;
+  name: string;
+  description: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    url: opts.url,
+    name: opts.name,
+    description: opts.description,
+    mainEntity: buildPersonJsonLd(),
+    isPartOf: { "@id": WEBSITE_ID },
   };
 }
 

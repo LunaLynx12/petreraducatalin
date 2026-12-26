@@ -14,9 +14,9 @@ export function ClientsLocationsSection() {
       <div className="container">
         <SectionHeader
           index="06"
-          eyebrow="Clients"
+          eyebrow="Locations"
           id="clients-heading"
-          title="Satisfied clients across Romania and the EU"
+          title="Locations across Romania and the EU"
           description={
             <>
               Penetration testing for teams in Romania, the Netherlands,

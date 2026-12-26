@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
+import { ArrowUpRight, Mail } from "lucide-react";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight, Mail } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { collaborators } from "@/data/collaborators";
 import { ogImages } from "@/lib/metadata";
 import { JsonLd } from "@/components/seo";
+import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
@@ -26,7 +26,7 @@ export async function generateMetadata({
   if (!collab) return {};
 
   return {
-    title: `${collab.name} - ${collab.headline}`,
+    title: { absolute: collab.metaTitle },
     description: collab.description,
     alternates: {
       canonical: `${siteConfig.url}/collaborator/${collab.slug}/`,
@@ -34,14 +34,14 @@ export async function generateMetadata({
     openGraph: {
       type: "profile",
       url: `${siteConfig.url}/collaborator/${collab.slug}/`,
-      title: `${collab.name} - ${collab.headline}`,
+      title: collab.metaTitle,
       description: collab.description,
       siteName: siteConfig.name,
       images: ogImages,
     },
     twitter: {
       card: "summary",
-      title: `${collab.name} - ${collab.headline}`,
+      title: collab.metaTitle,
       description: collab.description,
     },
   };
@@ -59,6 +59,8 @@ export default async function CollaboratorPage({
     "@type": "Person",
     name: collab.name,
     jobTitle: collab.title,
+    description: collab.description,
+    image: `${siteConfig.url}${collab.image}`,
     worksFor: { "@type": "Organization", name: collab.company },
     url: `${siteConfig.url}/collaborator/${collab.slug}/`,
     sameAs: collab.linkedin ? [collab.linkedin] : undefined,
@@ -72,15 +74,9 @@ export default async function CollaboratorPage({
     <article>
       <JsonLd data={personJsonLd} />
       <div className="container max-w-4xl pb-20 pt-32 md:pb-28 md:pt-40">
-        <Link
-          href="/#trusted-collaborators"
-          className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-muted transition-colors hover:text-accent"
-        >
-          <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-          Back to collaborators
-        </Link>
+        <Breadcrumbs items={[{ name: collab.name }]} />
 
-        <header className="mt-10 grid gap-8 border-b border-line pb-10 sm:grid-cols-[180px_1fr] sm:items-start sm:gap-10">
+        <header className="mt-4 grid gap-8 border-b border-line pb-10 sm:grid-cols-[180px_1fr] sm:items-start sm:gap-10">
           <Image
             src={collab.image}
             alt={`${collab.name} - ${collab.headline}`}

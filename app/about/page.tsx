@@ -3,16 +3,28 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { siteConfig } from "@/data/site";
+import { ogImages } from "@/lib/metadata";
 import { Reveal } from "@/components/reveal";
 import { PageHero } from "@/components/page-hero";
+import { Breadcrumbs } from "@/components/breadcrumbs";
+import { JsonLd, buildProfilePageJsonLd } from "@/components/seo";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
+const aboutMetaDescription =
+  "About Petre Radu Cătălin, a penetration tester in Brașov, Romania: NTT DATA, Kiwi Defence, eCPPT, and an MSc in Cyber Security at UniTBv.";
+
 export const metadata: Metadata = {
-  title: "About Petre Radu Cătălin",
-  description:
-    "Biography of Petre Radu Cătălin (Petre Radu), penetration tester in Brașov, Romania. Pentesting, bug bounty work, and practical security evaluation for teams across Romania.",
+  title: { absolute: "About Petre Radu Cătălin | Penetration Tester Brașov" },
+  description: aboutMetaDescription,
   alternates: { canonical: `${siteConfig.url}/about/` },
+  openGraph: {
+    type: "profile",
+    url: `${siteConfig.url}/about/`,
+    title: "About Petre Radu Cătălin | Penetration Tester Brașov",
+    description: aboutMetaDescription,
+    images: ogImages,
+  },
 };
 
 const extendedBio = [
@@ -29,7 +41,7 @@ const extendedBio = [
   {
     heading: "Training and research",
     paragraph:
-      "Petre has participated in Google.org Cybersecurity Seminars, worked through security labs and CTF-style exercises, and developed hands-on practice with tools such as Wireshark, Burp Suite, Splunk, Wazuh, and Suricata. That mix of academic study and practical training shapes how he approaches testing and reporting today.",
+      "Petre holds the eLearnSecurity Certified Penetration Tester (eCPPT), Certified Red Team Operator (CRTO), Burp Suite Certified Practitioner (BSCP), and TryHackMe Penetration Tester Level 1 (PT1) credentials. He has participated in Google.org Cybersecurity Seminars, worked through security labs and CTF-style exercises, and developed hands-on practice with tools such as Wireshark, Burp Suite, Splunk, Wazuh, and Suricata. That mix of academic study and practical training shapes how he approaches testing and reporting today.",
   },
   {
     heading: "Current work",
@@ -57,7 +69,15 @@ const coreSkills = [
 export default function AboutPage() {
   return (
     <article>
+      <JsonLd
+        data={buildProfilePageJsonLd({
+          url: `${siteConfig.url}/about/`,
+          name: "About Petre Radu Cătălin",
+          description: aboutMetaDescription,
+        })}
+      />
       <PageHero
+        breadcrumbs={<Breadcrumbs items={[{ name: "About" }]} />}
         eyebrow="Profile"
         title={
           <>

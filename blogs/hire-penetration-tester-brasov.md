@@ -1,5 +1,6 @@
 ---
 title: "How to Hire a Penetration Tester in Brașov"
+titleTag: "How to Hire a Penetration Tester in Brașov | Petre Radu"
 date: "2026-09-15"
 excerpt: "A practical checklist for Brașov companies hiring a pentester: scope, evidence, reporting, and red flags that turn a penetration test into expensive noise."
 tags: ["Penetration Testing","Brașov","Romania","Buying Guide"]

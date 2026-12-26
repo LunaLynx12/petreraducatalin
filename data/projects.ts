@@ -46,7 +46,7 @@ export const projects: Project[] = [
     title: "Custom Pentest Automation Toolkit",
     subtitle: "Recon & Vulnerability-Scanning Automation",
     description:
-      "An internal toolkit of Python and Bash scripts that automate reconnaissance, endpoint enumeration and vulnerability scanning. Used to deliver faster, repeatable assessments and cut end-to-end testing time by roughly 30% at NTT DATA.",
+      "An internal toolkit of Python and Bash scripts that automates reconnaissance, endpoint enumeration and vulnerability scanning. Built to make assessments faster and more repeatable, with structured output for reports.",
     tags: ["Python", "Bash", "Automation", "Offensive Security"],
     private: true,
     highlights: [

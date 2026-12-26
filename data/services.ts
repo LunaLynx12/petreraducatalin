@@ -257,10 +257,9 @@ export const brasovServiceRo: ServicePageContent = {
   path: "/ro/pentesting-brasov/",
   lang: "ro",
   title: "Test de penetrare Brașov",
-  metaTitle:
-    "Test de penetrare Brașov | Pentester Brașov | Petre Radu Cătălin",
-    metaDescription:
-      "Cauți pentester în Brașov? Petre Radu Cătălin oferă test de penetrare, testare de securitate pe web, rețea, Active Directory și cloud pentru companii din Brașov și România.",
+  metaTitle: "Test de penetrare Brașov | Petre Radu Cătălin",
+  metaDescription:
+    "Cauți pentester în Brașov? Petre Radu Cătălin oferă test de penetrare și testare de securitate pentru web, API, rețea, Active Directory și cloud.",
   h1: "Test de penetrare",
   h1Accent: "Brașov",
   intro:

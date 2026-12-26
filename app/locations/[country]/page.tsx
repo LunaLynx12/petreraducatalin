@@ -58,8 +58,8 @@ export default async function CountryLocationPage({ params }: PageProps) {
       answer: `Yes. Petre Radu Cătălin provides penetration testing and offensive security for teams in ${country.name}, including ${country.cities.map((c) => c.name).join(", ")}. Delivery is remote-first from Brașov, Romania, with EU-friendly collaboration.`,
     },
     {
-      question: `Which cities in ${country.name} do you support?`,
-      answer: `Satisfied clients and engagements cover ${country.cities.map((c) => (c.nameLocal ? `${c.name} (${c.nameLocal})` : c.name)).join(", ")}.`,
+      question: `Which cities in ${country.name} do you cover?`,
+      answer: `Teams in ${country.cities.map((c) => (c.nameLocal ? `${c.name} (${c.nameLocal})` : c.name)).join(", ")} can book remote-first penetration testing from Brașov, Romania. On-site work is arranged in Romania when the engagement needs it.`,
     },
     {
       question: `How do I hire a pentester for ${country.name}?`,
@@ -92,7 +92,7 @@ export default async function CountryLocationPage({ params }: PageProps) {
             ]}
           />
         }
-        eyebrow={`${country.code} · satisfied clients · remote EU delivery`}
+        eyebrow={`${country.code} · remote-first delivery · EU timezone`}
         title={
           <>
             {country.h1}{" "}

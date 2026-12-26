@@ -36,8 +36,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!data) return {};
 
   const label = data.nameLocal ?? data.name;
-  const title = `Pentester ${label} | Penetration Tester ${data.country.name} | Petre Radu`;
-  const description = `Penetration tester for teams in ${label}, ${data.country.name}. Petre Radu Cătălin delivers remote web, API, AD, cloud, and red team style testing. Satisfied clients in ${label}.`;
+  const title = `Pentester ${label} | ${data.country.name} | Petre Radu Cătălin`;
+  const description = `Penetration testing for teams in ${label}, ${data.country.name}: remote web, API, Active Directory, cloud, and red team style assessments from Brașov.`;
 
   return {
     title: { absolute: title },
@@ -79,7 +79,7 @@ export default async function CityLocationPage({ params }: PageProps) {
     },
     {
       question: `Is ${label} covered as part of ${data.country.name} delivery?`,
-      answer: `Yes. ${label}${data.isCapital ? ` is the capital of ${data.country.name} and` : ""} is explicitly listed among cities with satisfied clients for offensive security and penetration testing.`,
+      answer: `Yes. ${label}${data.isCapital ? ` is the capital of ${data.country.name} and` : ""} is covered through remote-first penetration testing from Brașov, Romania, with clear reporting and remediation support.`,
     },
     {
       question: `How do I start a pentest for a ${label} company?`,
@@ -113,13 +113,13 @@ export default async function CityLocationPage({ params }: PageProps) {
             ]}
           />
         }
-        eyebrow={`${data.country.code} · ${data.isCapital ? "capital city" : "major city"} · satisfied clients`}
+        eyebrow={`${data.country.code} · ${data.isCapital ? "capital city" : "major city"} · remote-first delivery`}
         title={
           <>
             Pentester <em className="italic text-clay">{label}</em>
           </>
         }
-        description={`Looking for a penetration tester for a team in ${label}, ${data.country.name}? I am Petre Radu Cătălin, based in Brașov, Romania. I deliver remote offensive assessments for web, API, Active Directory, and cloud, with satisfied clients in ${label}.`}
+        description={`Looking for a penetration tester for a team in ${label}, ${data.country.name}? I am Petre Radu Cătălin, based in Brașov, Romania. I deliver remote offensive assessments for web, API, Active Directory, and cloud.`}
         meta={
           <>
             <span className="inline-flex items-center gap-1.5">

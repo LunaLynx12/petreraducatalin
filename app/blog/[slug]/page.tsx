@@ -5,6 +5,7 @@ import { ArrowLeft } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { getAllPosts, getPost } from "@/lib/posts";
 import { JsonLd } from "@/components/seo";
+import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Badge } from "@/components/ui/badge";
 import { formatDate } from "@/lib/utils";
 
@@ -24,7 +25,7 @@ export async function generateMetadata({
   if (!post) return {};
 
   return {
-    title: post.title,
+    title: { absolute: post.titleTag },
     description: post.excerpt,
     alternates: {
       canonical: `${siteConfig.url}/blog/${post.slug}/`,
@@ -32,7 +33,7 @@ export async function generateMetadata({
     openGraph: {
       type: "article",
       url: `${siteConfig.url}/blog/${post.slug}/`,
-      title: post.title,
+      title: post.titleTag,
       description: post.excerpt,
       publishedTime: post.date,
       tags: post.tags,
@@ -48,7 +49,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: post.title,
+      title: post.titleTag,
       description: post.excerpt,
     },
   };
@@ -74,11 +75,7 @@ export default async function PostPage({ params }: PostPageProps) {
       jobTitle: "Penetration Tester",
       worksFor: { "@type": "Organization", name: "NTT DATA" },
     },
-    publisher: {
-      "@type": "Organization",
-      name: "Petre Radu Cătălin",
-      logo: { "@type": "ImageObject", url: `${siteConfig.url}/favicon.png` },
-    },
+    publisher: { "@id": `${siteConfig.url}/#person` },
     mainEntityOfPage: `${siteConfig.url}/blog/${post.slug}/`,
     image: `${siteConfig.url}${post.cover}`,
     keywords: post.tags.join(", "),
@@ -88,9 +85,15 @@ export default async function PostPage({ params }: PostPageProps) {
     <article>
       <JsonLd data={articleJsonLd} />
       <div className="container max-w-3xl pb-20 pt-32 md:pb-28 md:pt-40">
+        <Breadcrumbs
+          items={[
+            { name: "Blog", href: "/blog/" },
+            { name: post.title },
+          ]}
+        />
         <Link
           href="/blog/"
-          className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-muted transition-colors hover:text-accent"
+          className="mt-6 inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-muted transition-colors hover:text-accent"
         >
           <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
           All articles

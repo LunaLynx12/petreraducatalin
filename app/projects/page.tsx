@@ -3,17 +3,29 @@ import Link from "next/link";
 import { ArrowUpRight, Check, Github, Lock } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { projects } from "@/data/projects";
+import { ogImages } from "@/lib/metadata";
 import { JsonLd } from "@/components/seo";
 import { Reveal } from "@/components/reveal";
 import { PageHero } from "@/components/page-hero";
+import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
+const projectsMetaDescription =
+  "Open-source security tools and selected projects by Petre Radu Cătălin: MalwarePeek static analysis, Authenticode research, and pentest automation.";
+
 export const metadata: Metadata = {
-  title: "Projects & Case Studies",
-  description: `Projects and case studies by Petre Radu Cătălin - MalwarePeek static malware analysis, Authenticode signature research, and pentest automation tooling for NTT DATA engagements.`,
+  title: { absolute: "Projects & Case Studies | Petre Radu Cătălin" },
+  description: projectsMetaDescription,
   alternates: { canonical: `${siteConfig.url}/projects/` },
+  openGraph: {
+    type: "website",
+    url: `${siteConfig.url}/projects/`,
+    title: "Projects & Case Studies | Petre Radu Cătălin",
+    description: projectsMetaDescription,
+    images: ogImages,
+  },
 };
 
 const projectJsonLd = projects.map((project) => ({
@@ -28,10 +40,11 @@ const projectJsonLd = projects.map((project) => ({
     url: siteConfig.url,
   },
   codeRepository: project.repo,
-  programmingLanguage: ["Python", "Bash"],
+  programmingLanguage: project.tags.includes("Bash")
+    ? ["Python", "Bash"]
+    : ["Python"],
   keywords: project.tags.join(", "),
   url: `${siteConfig.url}/projects/#${project.slug}`,
-  datePublished: "2026",
 }));
 
 export default function ProjectsPage() {
@@ -39,13 +52,14 @@ export default function ProjectsPage() {
     <article>
       <JsonLd data={projectJsonLd} />
       <PageHero
+        breadcrumbs={<Breadcrumbs items={[{ name: "Projects" }]} />}
         eyebrow="Selected work"
         title={
           <>
             Projects &amp; <em className="italic text-clay">Case Studies</em>
           </>
         }
-        description="Deep-dives into the projects of Petre Radu Cătălin — tools for malware analysis, forensic research, and the automation that makes penetration testing at NTT DATA faster and more repeatable."
+        description="Open-source and internal projects by Petre Radu Cătălin: MalwarePeek for static PE analysis, Authenticode signature research, and a pentest automation toolkit built for repeatable assessments."
         meta={
           <>
             <span>{projects.length} projects</span>

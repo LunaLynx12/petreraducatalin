@@ -144,6 +144,16 @@ export const landingAngles: Record<string, LandingAngle> = {
       "Contact direct pe email, fără intermediari",
     ],
   },
+  "ai-llm-security-testing": {
+    heading: "The model is not the whole attack surface",
+    text: "An LLM feature brings prompts, retrieval, tools, and downstream systems that trust model output. Most of the risk lives in how those pieces connect, and that is where this assessment focuses.",
+    points: [
+      "Direct and indirect prompt injection paths",
+      "Cross-tenant and retrieval data leakage checks",
+      "Tool-use and excessive-agency abuse cases",
+      "Output handling before it reaches users or systems",
+    ],
+  },
   "penetration-testing-brasov": {
     heading: "How a Brașov engagement runs",
     text: "Scoping call, written authorization, testing window, then a report with evidence and a remediation order. On-site kickoff is available locally; the rest runs remote.",

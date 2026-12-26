@@ -65,16 +65,16 @@ export const keywordLandings: KeywordLanding[] = [
     path: "/pentester-brasov/",
     lang: "en",
     title: "Pentester Brașov",
-    metaTitle: "Pentester Brașov #1 Choice | Petre Radu Cătălin",
+    metaTitle: "Pentester Brașov | Petre Radu Cătălin",
     metaDescription:
-      "Looking for a pentester in Brașov? Petre Radu Cătălin is the named penetration tester based in Brașov, Romania. Web, AD, cloud assessments with clear remediation.",
+      "Looking for a pentester in Brașov? Petre Radu Cătălin is a Brașov-based penetration tester covering web, API, AD, and cloud with clear remediation.",
     h1: "Pentester",
     h1Accent: "Brașov",
     intro:
-      "If you searched for a pentester in Brașov, you want a named specialist, not an anonymous PDF mill. I am Petre Radu Cătălin, a penetration tester living in Brașov, Romania. I run practical offensive assessments and explain risk in language your engineers can fix.",
+      "If you searched for a pentester in Brașov, you want a named specialist who scopes, tests, and reports the work. I am Petre Radu Cătălin, a penetration tester based in Brașov, Romania. I run practical offensive assessments and explain risk in language your engineers can act on.",
     whoForHeading: "When companies in Brașov hire me",
     whoFor: [
-      "Product teams that need a pentester Brașov clients can name in security questionnaires",
+      "Product teams in Brașov that need a named tester to reference in security questionnaires",
       "SMEs that want exploitable findings before a customer security review or enterprise sale",
       "Founders who prefer a human lead tester with optional specialist support",
       "IT leads who need Romanian timezone delivery and optional on-site kickoff",
@@ -438,9 +438,9 @@ export const keywordLandings: KeywordLanding[] = [
     path: "/ro/pret-test-de-penetrare/",
     lang: "ro",
     title: "Preț test de penetrare",
-    metaTitle: "Preț test de penetrare | Pret test de penetrare firme | Petre Radu",
+    metaTitle: "Preț test de penetrare | Petre Radu Cătălin",
     metaDescription:
-      "Cât costă un test de penetrare în România? Orientare de preț pentru web, API, rețea și Active Directory. Ofertă pe scope de la Petre Radu Cătălin, Brașov.",
+      "Cât costă un test de penetrare în România? Ghid de preț pentru web, API, rețea și Active Directory, cu ofertă pe scope de la Petre Radu Cătălin.",
     h1: "Preț test de",
     h1Accent: "penetrare",
     intro:
@@ -548,7 +548,7 @@ export const keywordLandings: KeywordLanding[] = [
     title: "Firme pentesting România",
     metaTitle: "Firme pentesting România | Cum alegi | Petre Radu Cătălin",
     metaDescription:
-      "Cauți firme pentesting România? Compară expert nominalizat vs firmă. Petre Radu Cătălin (Brașov) oferă test de penetrare hands-on; Kiwi Defence e brandul de companie.",
+      "Firme pentesting România: cum compari ofertele de test de penetrare, ce livrabile contează și cum primești o propunere pe scope, nu un preț generic.",
     h1: "Firme pentesting",
     h1Accent: "România",
     intro:
@@ -648,13 +648,13 @@ export const keywordLandings: KeywordLanding[] = [
     path: "/ro/nis2-testare-securitate-brasov/",
     lang: "ro",
     title: "NIS2 testare securitate Brașov",
-    metaTitle: "Servicii conformare NIS2 Brașov | Testare securitate | Petre Radu",
+    metaTitle: "NIS2 testare securitate Brașov | Petre Radu Cătălin",
     metaDescription:
       "Servicii de testare de securitate pentru teme NIS2 în Brașov și România: test de penetrare web, API, rețea, dovezi exploatabile. Petre Radu Cătălin.",
     h1: "NIS2 · testare",
     h1Accent: "Brașov",
     intro:
-      "Companii obligate de Directiva NIS2 nu caută un «hacker», ci dovezi că riscurile tehnice sunt testate. Ofer testare de securitate și test de penetrare din Brașov: web, API, rețea, identitate. Nu vând certificate de conformitate; livrezi findings validate pe care le poți lega de programul tău de risc.",
+      "Companii obligate de Directiva NIS2 nu caută un «hacker», ci dovezi că riscurile tehnice sunt testate. Ofer testare de securitate și test de penetrare din Brașov: web, API, rețea, identitate. Nu vând certificate de conformitate; livrez findings validate pe care le poți lega de programul tău de risc.",
     whoForHeading: "Pentru cine",
     whoFor: [
       "Organizații din Brașov / România cu obligații sau presiune tip NIS2",
@@ -750,13 +750,13 @@ export const keywordLandings: KeywordLanding[] = [
     path: "/ro/pentest-magazin-online/",
     lang: "ro",
     title: "Pentest magazin online",
-    metaTitle: "Pentest magazin online Shopify / WooCommerce | Petre Radu",
+    metaTitle: "Pentest magazin online: când ai nevoie? | Petre Radu Cătălin",
     metaDescription:
-      "Pentest magazin online Shopify sau WooCommerce: plăți, conturi, cupoane, IDOR pe comenzi. Testare de securitate e-commerce din Brașov, România.",
+      "Ai magazin online și te întrebi dacă ai nevoie de pentest? Vezi ce verifici la Shopify, WooCommerce sau cod custom și când programezi testarea.",
     h1: "Pentest magazin",
     h1Accent: "online",
     intro:
-      "Magazinele online Shopify / WooCommerce (și custom) adună plăți, date personale și logică de cupoane. Un pentest magazin online verifică dacă un atacator poate fura sesiuni, modifica prețuri, citi comenzi străine sau abuza API-ul storefront-ului.",
+      "Ai magazin online și te întrebi dacă ai nevoie de un pentest? Magazinele Shopify, WooCommerce sau custom adună plăți, date personale și logică de cupoane. Un test de penetrare verifică dacă un atacator poate fura sesiuni, modifica prețuri, citi comenzi străine sau abuza API-ul storefront-ului. Stabilim împreună ce risc contează pentru lansarea sau campania ta, apoi testăm doar ce e relevant.",
     whoForHeading: "Pentru cine",
     whoFor: [
       "Shop-uri pe Shopify, WooCommerce, Magento sau stack custom",
@@ -807,10 +807,20 @@ export const keywordLandings: KeywordLanding[] = [
     localHeading: "Livrare",
     localText:
       "Remote din Brașov pentru magazine din toată România. EN/RO reporting.",
-    faqHeading: "FAQ e-commerce",
+    faqHeading: "FAQ: când și ce testezi la un magazin online",
     faqs: [
       {
-        question: "Testezi Shopify SaaS sau doar tema/app-urile mele?",
+        question: "Când am nevoie de un pentest pentru magazinul online?",
+        answer:
+          "Înainte de campanii mari (Black Friday, Crăciun), la lansare, după integrarea unei plăți sau a unui curier nou, când ai dezvoltare custom ori când un client enterprise îți cere dovezi de securitate.",
+      },
+      {
+        question: "Când pot amâna testarea?",
+        answer:
+          "Dacă magazinul e abia în stadiu de concept sau nu are încă plăți live și date reale de clienți, amână pentestul până când ai un flux real de checkout. Un test pe ceva neterminat consumă buget fără să arate riscul real.",
+      },
+      {
+        question: "Testezi Shopify SaaS sau doar tema și app-urile mele?",
         answer:
           "Scope-ul se concentrează pe ce controlezi tu: temă, apps, checkout custom, integrări. Platforma SaaS are limite; le discutăm transparent.",
       },
@@ -938,7 +948,7 @@ export const keywordLandings: KeywordLanding[] = [
     path: "/ro/verificare-vulnerabilitati-api/",
     lang: "ro",
     title: "Verificare vulnerabilități API",
-    metaTitle: "Verificare vulnerabilități API | API pentest | Petre Radu",
+    metaTitle: "Verificare vulnerabilități API | Petre Radu Cătălin",
     metaDescription:
       "Verificare vulnerabilități API: BOLA/IDOR, auth broken, mass assignment, rate limit. Test de penetrare API REST/GraphQL din Brașov, România.",
     h1: "Verificare vulnerabilități",
@@ -1023,7 +1033,7 @@ export const keywordLandings: KeywordLanding[] = [
     path: "/ro/testare-securitate-retea-interna/",
     lang: "ro",
     title: "Testare securitate rețea internă",
-    metaTitle: "Testare securitate rețea internă | Internal pentest | Petre Radu",
+    metaTitle: "Testare securitate rețea internă | Petre Radu Cătălin",
     metaDescription:
       "Testare securitate rețea internă: segmentare, servicii expuse, Active Directory, mișcare laterală. Evaluare ofensivă din Brașov, România.",
     h1: "Testare securitate",
@@ -1170,7 +1180,7 @@ export const keywordLandings: KeywordLanding[] = [
     path: "/ecommerce-penetration-testing/",
     lang: "en",
     title: "E-commerce Penetration Testing",
-    metaTitle: "E-commerce / Shopify / WooCommerce Pentest | Petre Radu",
+    metaTitle: "E-commerce Penetration Testing | Petre Radu Cătălin",
     metaDescription:
       "E-commerce penetration testing for Shopify, WooCommerce, and custom shops: checkout logic, IDOR on orders, plugin risk. Brașov-based pentester.",
     h1: "E-commerce",
@@ -1262,6 +1272,119 @@ export const keywordLandings: KeywordLanding[] = [
     serviceSchema: {
       name: "Internal Network Penetration Testing",
       serviceType: "Internal Network Penetration Testing",
+      areaName: "Romania",
+      areaType: "Country",
+    },
+  }),
+  page({
+    slug: "ai-llm-security-testing",
+    path: "/ai-llm-security-testing/",
+    lang: "en",
+    title: "AI & LLM Security Testing",
+    metaTitle: "AI & LLM Security Testing | Petre Radu Cătălin",
+    metaDescription:
+      "AI and LLM security testing for chatbot, RAG, and agent applications: prompt injection, data leakage, excessive agency, and unsafe tool use.",
+    h1: "AI & LLM",
+    h1Accent: "security testing",
+    intro:
+      "AI features add a new attack surface: untrusted prompts, retrieved documents, tool calls, and model output that downstream systems trust. I test LLM-backed applications offensively, with the same written scope and evidence standard as a web application penetration test. The work focuses on the application around the model: prompts, retrieval, tools, auth, and integrations.",
+    whoForHeading: "When an LLM security review fits",
+    whoFor: [
+      "Teams shipping a chatbot, RAG assistant, or AI agent to customers or staff",
+      "SaaS products adding an AI feature on top of an existing web app and API",
+      "Engineering teams that need concrete abuse cases before an AI feature goes live",
+      "Security leads preparing evidence of technical testing for customer or risk reviews",
+    ],
+    whatHeading: "What I test in an LLM application",
+    whatItems: [
+      {
+        title: "Prompt injection and jailbreaks",
+        text: "Direct injection through chat input and indirect injection through retrieved documents, web pages, emails, and other untrusted content the model reads.",
+      },
+      {
+        title: "RAG and data leakage",
+        text: "Cross-tenant or cross-role retrieval, system prompt extraction, sensitive context in responses, and data left in logs or traces.",
+      },
+      {
+        title: "Tool and agent abuse",
+        text: "Excessive agency, overly broad connectors, tool arguments that reach internal services or the network, and missing confirmation on destructive actions.",
+      },
+      {
+        title: "Output handling and access control",
+        text: "Markdown or HTML injection, unsafe downstream parsing of model output, missing auth or rate limits on AI endpoints, and abuse of token or cost budgets.",
+      },
+    ],
+    processHeading: "How an LLM assessment runs",
+    processSteps: [
+      {
+        title: "Scope and threat model",
+        text: "We list the AI features, models, retrieval sources, tools, user roles, and boundaries, then agree test accounts and safety rules.",
+      },
+      {
+        title: "Hands-on probing",
+        text: "Manual testing of direct and indirect injection, retrieval boundaries, role separation, and output handling. Automation supports coverage; findings are validated by hand.",
+      },
+      {
+        title: "Chain the impact",
+        text: "Where relevant, I follow model output into tools, data stores, and other users to show what an attacker can actually reach.",
+      },
+      {
+        title: "Report and remediation",
+        text: "Reproducible prompts or conversation traces, impact and severity, plus concrete controls: input and output handling, least-privilege tools, retrieval filtering, and monitoring.",
+      },
+    ],
+    methodologyHeading: "Methodology and boundaries",
+    methodologyText:
+      "The assessment is grounded in the OWASP Top 10 for LLM Applications and standard web and API testing practice. I test the application around the model. Model weights and training data are out of scope. I do not promise that every model can be jailbroken; I report only what was demonstrated with evidence.",
+    methodologyPoints: [
+      "OWASP Top 10 for LLM Applications",
+      "Manual adversarial prompting, not only automated scanners",
+      "Web and API testing where the AI feature depends on them",
+      "Reproducible evidence and severity tied to real impact",
+    ],
+    pricingHeading: "Budget orientation",
+    pricingText:
+      "A focused review of one chatbot or RAG feature costs less than an agent platform with many tools, roles, and integrations. Scope depends on the number of AI features, retrieval sources, and connectors. I quote after a short discovery call so the proposal matches what you are actually shipping.",
+    localHeading: "Remote-first from Brașov",
+    localText:
+      "Based in Brașov, Romania, I work remotely with product teams across Romania and the EU, with reports in English or Romanian. The approach is described in more detail in the article on AI security testing for LLMs.",
+    faqHeading: "FAQ: LLM security testing",
+    faqs: [
+      {
+        question: "Do you test the model itself or the application around it?",
+        answer:
+          "The application around the model: prompts, retrieval, tools, auth, and integrations. Model weights and fine-tuning are out of scope. That boundary is stated before any work starts.",
+      },
+      {
+        question: "Do you need production access?",
+        answer:
+          "Staging or a test tenant with representative data is preferred. Production is tested only with written authorization, agreed constraints, and a defined test window.",
+      },
+      {
+        question: "Can you test a RAG chatbot over internal documents?",
+        answer:
+          "Yes. I use scoped test documents and test accounts to check whether retrieval respects permissions, whether one tenant can reach another tenant's content, and whether sensitive context leaks into responses.",
+      },
+      {
+        question: "Is this a compliance certification?",
+        answer:
+          "No. It is technical testing with evidence. The report can support your risk or customer review work, but it is not a legal or compliance certificate.",
+      },
+    ],
+    ctaHeading: "Talk about your AI feature",
+    ctaText:
+      "Describe the assistant, RAG pipeline, or agent you are shipping and your timeline. I will reply with a scoped test plan.",
+    ctaLabel: "Contact Petre Radu",
+    relatedLabel: "Related pages",
+    related: [
+      { label: "AI security article", href: "/blog/ai-security-testing-llms/" },
+      { label: "API Penetration Testing", href: "/api-penetration-testing/" },
+      { label: "Testare aplicație web (RO)", href: "/ro/testare-securitate-aplicatie-web/" },
+      { label: "All services", href: "/services/" },
+    ],
+    serviceSchema: {
+      name: "AI & LLM Security Testing",
+      serviceType: "AI Application Security Testing",
       areaName: "Romania",
       areaType: "Country",
     },

@@ -51,14 +51,6 @@ export const hreflangPairs: Record<
     en: "/internal-network-penetration-testing/",
     ro: "/ro/testare-securitate-retea-interna/",
   },
-  "/nis2-security-testing-romania/": {
-    en: "/nis2-security-testing-romania/",
-    ro: "/ro/nis2-testare-securitate-brasov/",
-  },
-  "/ro/nis2-testare-securitate-brasov/": {
-    en: "/nis2-security-testing-romania/",
-    ro: "/ro/nis2-testare-securitate-brasov/",
-  },
 };
 
 /**

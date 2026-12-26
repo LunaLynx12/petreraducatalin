@@ -46,7 +46,7 @@ export function Hero() {
           </div>
 
           <h1 className="mt-8 font-serif text-[clamp(3.5rem,8.5vw,7rem)] leading-[0.9] tracking-[-0.04em] text-ink">
-            <span className="block">Petre Radu</span>
+            <span className="block">Petre Radu</span>{" "}
             <span className="block italic text-clay">Cătălin</span>
           </h1>
 

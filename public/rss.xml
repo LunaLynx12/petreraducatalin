@@ -8,7 +8,7 @@
     <lastBuildDate>Sat, 24 Oct 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://petreraducatalin.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Ghid practic: securitate AWS și Azure înainte de un pentest</title>
+      <title>Securitate AWS și Azure înainte de pentest</title>
       <link>https://petreraducatalin.com/blog/ghid-securitate-aws-azure/</link>
       <guid isPermaLink="true">https://petreraducatalin.com/blog/ghid-securitate-aws-azure/</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
@@ -20,11 +20,11 @@
       <author>Petre Radu Cătălin</author>
     </item>
     <item>
-      <title>Cum se repară vulnerabilități IDOR și XSS (ghid practic)</title>
+      <title>Cum repari IDOR și XSS după pentest</title>
       <link>https://petreraducatalin.com/blog/reparare-vulnerabilitati-idor-xss/</link>
       <guid isPermaLink="true">https://petreraducatalin.com/blog/reparare-vulnerabilitati-idor-xss/</guid>
       <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Pași concreți pentru a remedia IDOR (Broken Object Level Authorization) și XSS după un pentest: cauze, fix-uri și cum verifici că riscul e închis.</description>
+      <description>Pași concreți pentru a remedia IDOR și XSS după un pentest: cauze, fix-uri și cum verifici că riscul este închis.</description>
       <category>IDOR</category>
       <category>XSS</category>
       <category>Remediere</category>
@@ -32,11 +32,11 @@
       <author>Petre Radu Cătălin</author>
     </item>
     <item>
-      <title>Cum alegi un pentester în Brașov (ghid practic)</title>
+      <title>Cum alegi un pentester în Brașov</title>
       <link>https://petreraducatalin.com/blog/cum-alegi-pentester-brasov/</link>
       <guid isPermaLink="true">https://petreraducatalin.com/blog/cum-alegi-pentester-brasov/</guid>
       <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Ghid în română pentru firme din Brașov care caută pentester, test de penetrare, ethical hacking sau testare de securitate: ce să ceri, ce să eviți și cum începi.</description>
+      <description>Ghid pentru firme din Brașov care caută pentester sau test de penetrare: ce să ceri, ce să eviți și cum începi o colaborare.</description>
       <category>Test de penetrare</category>
       <category>Brașov</category>
       <category>România</category>
@@ -56,11 +56,11 @@
       <author>Petre Radu Cătălin</author>
     </item>
     <item>
-      <title>Pentester Brașov vs Security Company: Who Should You Hire?</title>
+      <title>Pentester Brașov vs Security Company</title>
       <link>https://petreraducatalin.com/blog/pentester-brasov-vs-company/</link>
       <guid isPermaLink="true">https://petreraducatalin.com/blog/pentester-brasov-vs-company/</guid>
       <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
-      <description>When to hire Petre Radu Cătălin as a named pentester in Brașov, and when Kiwi Defence company services are the better fit. Clear buying guide for Romanian teams.</description>
+      <description>When to hire Petre Radu Cătălin as a named pentester in Brașov, and when Kiwi Defence company services fit better. A clear buying guide.</description>
       <category>Penetration Testing</category>
       <category>Brașov</category>
       <category>Romania</category>
@@ -68,11 +68,11 @@
       <author>Petre Radu Cătălin</author>
     </item>
     <item>
-      <title>What a Real Pentest Engagement in Romania Looks Like (Sanitized Lessons)</title>
+      <title>What a Real Pentest Engagement Looks Like</title>
       <link>https://petreraducatalin.com/blog/pentest-engagement-romania-sanitized-lessons/</link>
       <guid isPermaLink="true">https://petreraducatalin.com/blog/pentest-engagement-romania-sanitized-lessons/</guid>
       <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Sanitized lessons from penetration testing engagements with Romanian teams: where projects stall, which findings recur, and how reporting has to work for mixed English and Romanian stakeholders.</description>
+      <description>Sanitized lessons from penetration testing engagements with Romanian teams: where projects stall, which findings recur, and how reporting works.</description>
       <category>Penetration Testing</category>
       <category>Romania</category>
       <category>Brașov</category>
@@ -80,11 +80,11 @@
       <author>Petre Radu Cătălin</author>
     </item>
     <item>
-      <title>Web App Pentest Checklist for Romanian SMEs (NIS2-Ready Thinking)</title>
+      <title>Web App Pentest Checklist for Romanian SMEs</title>
       <link>https://petreraducatalin.com/blog/web-app-pentest-checklist-romania-nis2/</link>
       <guid isPermaLink="true">https://petreraducatalin.com/blog/web-app-pentest-checklist-romania-nis2/</guid>
       <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
-      <description>A practical web application penetration testing checklist for Romanian SMEs that need evidence of risk management, not theatre. Built for product, IT, and security owners.</description>
+      <description>A practical web application penetration testing checklist for Romanian SMEs that need evidence of risk management, not theatre.</description>
       <category>Penetration Testing</category>
       <category>NIS2</category>
       <category>Romania</category>
@@ -92,11 +92,11 @@
       <author>Petre Radu Cătălin</author>
     </item>
     <item>
-      <title>Pentesting Costs in Romania (2026): What Actually Drives Price</title>
+      <title>Pentesting Costs in Romania (2026)</title>
       <link>https://petreraducatalin.com/blog/pentesting-costs-romania-2026/</link>
       <guid isPermaLink="true">https://petreraducatalin.com/blog/pentesting-costs-romania-2026/</guid>
       <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
-      <description>What Romanian companies should budget for web, infrastructure, and Active Directory penetration testing in 2026, and which scope choices change the price the most.</description>
+      <description>What drives the cost of web, infrastructure, and Active Directory penetration testing in Romania in 2026, and which scope choices change the price.</description>
       <category>Penetration Testing</category>
       <category>Romania</category>
       <category>Pricing</category>
@@ -116,11 +116,11 @@
       <author>Petre Radu Cătălin</author>
     </item>
     <item>
-      <title>From Web App to Domain Admin: A Red Team Playbook</title>
+      <title>From Web App to Domain Admin</title>
       <link>https://petreraducatalin.com/blog/from-web-app-to-domain-admin/</link>
       <guid isPermaLink="true">https://petreraducatalin.com/blog/from-web-app-to-domain-admin/</guid>
       <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
-      <description>A practical, phase-by-phase breakdown of how a single web application flaw can be chained into full Active Directory compromise - and the detection gaps that let it happen.</description>
+      <description>A phase-by-phase breakdown of how a web application flaw can be chained into Active Directory compromise, and the detection gaps that allow it.</description>
       <category>Penetration Testing</category>
       <category>Red Team</category>
       <category>Active Directory</category>
@@ -128,22 +128,23 @@
       <author>Petre Radu Cătălin</author>
     </item>
     <item>
-      <title>AI Security: Testing LLMs for Prompt Injection and Data Exfiltration</title>
+      <title>LLM Penetration Testing: Prompt Injection, RAG &amp; Agents</title>
       <link>https://petreraducatalin.com/blog/ai-security-testing-llms/</link>
       <guid isPermaLink="true">https://petreraducatalin.com/blog/ai-security-testing-llms/</guid>
       <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-      <description>A field guide to how I evaluate AI systems offensively - prompt injection, indirect injection through retrieved content, and the data-exfiltration bugs that leak what LLMs are told through their own outputs.</description>
+      <description>A research-based LLM penetration testing methodology: direct and indirect prompt injection, RAG poisoning, excessive agency, and practical defenses.</description>
       <category>AI Security</category>
       <category>Penetration Testing</category>
       <category>LLM Security</category>
+      <category>RAG Security</category>
       <author>Petre Radu Cătălin</author>
     </item>
     <item>
-      <title>Cloud Misconfigurations That Pentesters Love to Exploit</title>
+      <title>Cloud Misconfigurations That Pentesters Exploit</title>
       <link>https://petreraducatalin.com/blog/cloud-misconfigurations-pentesters-love/</link>
       <guid isPermaLink="true">https://petreraducatalin.com/blog/cloud-misconfigurations-pentesters-love/</guid>
       <pubDate>Sat, 05 Sep 2026 00:00:00 GMT</pubDate>
-      <description>The top cloud misconfigurations I encounter on real engagements - S3 buckets, over-permissive roles, exposed credentials, and public snapshots - and how to find them before the attackers do.</description>
+      <description>The cloud misconfigurations I look for on assessments: exposed storage, over-permissive roles, leaked credentials, and public snapshots, with fixes.</description>
       <category>Cloud Security</category>
       <category>Penetration Testing</category>
       <category>AWS</category>

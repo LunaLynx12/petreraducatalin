@@ -3,29 +3,31 @@ import Link from "next/link";
 import { ArrowUpRight, MapPin } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { servedCountries } from "@/data/locations";
+import { ogImages } from "@/lib/metadata";
 import { Reveal } from "@/components/reveal";
 import { PageHero } from "@/components/page-hero";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { JsonLd, buildProfessionalServiceJsonLd } from "@/components/seo";
 
 export const metadata: Metadata = {
-  title: {
-    absolute:
-      "Locations | Romania Netherlands Austria Finland | Petre Radu Cătălin",
-  },
+  title: { absolute: "Penetration Testing Locations | Petre Radu Cătălin" },
   description:
-    "Penetration testing locations: Romania (București, Brașov, Cluj, Timișoara), Netherlands (Amsterdam, Rotterdam, The Hague), Austria (Vienna, Graz, Linz), Finland (Helsinki, Espoo, Tampere).",
+    "Penetration testing for teams in Romania, the Netherlands, Austria, and Finland. Remote-first from Brașov, with on-site work in Romania when it helps.",
   alternates: { canonical: `${siteConfig.url}/locations/` },
   keywords: [
     "Penetration Tester Romania",
     "Penetration Tester Netherlands",
     "Penetration Tester Austria",
     "Penetration Tester Finland",
-    "Pentester Amsterdam",
-    "Pentester Vienna",
-    "Pentester Helsinki",
-    "Pentester Bucharest",
   ],
+  openGraph: {
+    type: "website",
+    url: `${siteConfig.url}/locations/`,
+    title: "Penetration Testing Locations | Petre Radu Cătălin",
+    description:
+      "Penetration testing for teams in Romania, the Netherlands, Austria, and Finland. Remote-first from Brașov, with on-site work in Romania when it helps.",
+    images: ogImages,
+  },
 };
 
 export default function LocationsHubPage() {
@@ -40,7 +42,7 @@ export default function LocationsHubPage() {
             Where clients <em className="italic text-clay">work with me</em>
           </>
         }
-        description="Petre Radu Cătălin delivers penetration testing and offensive security for satisfied clients in Romania, the Netherlands, Austria, and Finland. Home base: Brașov. Delivery: remote across the EU, with on-site options in Romania when useful."
+        description="Petre Radu Cătălin delivers penetration testing and offensive security for teams in Romania, the Netherlands, Austria, and Finland. Home base: Brașov. Delivery: remote across the EU, with on-site options in Romania when useful."
         meta={
           <>
             <span>{servedCountries.length} countries</span>

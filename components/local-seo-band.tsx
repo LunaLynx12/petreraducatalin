@@ -97,6 +97,12 @@ export function LocalSeoBand() {
             >
               All pentesting service pages
             </Link>
+            <Link
+              href="/ai-llm-security-testing/"
+              className="transition-colors hover:text-ink"
+            >
+              AI / LLM security testing
+            </Link>
             <Link href="/for-ai/" className="transition-colors hover:text-ink">
               AI citation facts
             </Link>

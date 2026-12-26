@@ -22,7 +22,7 @@ export function LocationTicker() {
       <div className="container">
         <div className="grid items-center gap-4 py-5 md:grid-cols-[auto_1fr] md:gap-10">
           <p className="whitespace-nowrap font-mono text-[10px] uppercase tracking-[0.2em] text-muted">
-            Satisfied clients in
+            Locations covered
           </p>
           <Marquee items={locations} className="border-y-0" speed="95s" />
         </div>
